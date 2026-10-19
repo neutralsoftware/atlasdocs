@@ -1,0 +1,307 @@
+---
+title: "Input"
+description: "Global input polling, text input, mouse capture, and named action registration."
+---
+**Module:** `atlas/input`
+
+Global input polling, text input, mouse capture, and named action registration.
+
+## Declaration
+
+```ts
+export const Input: {
+        /**
+         * Registers an input action and returns the registered action.
+         *
+         * @param action - The named input action to register.
+         * @returns The registered input action.
+         */
+        addAction(action: InputAction): InputAction;
+        /**
+         * Clears the registered input actions.
+         */
+        resetActions(): void;
+
+        /**
+         * Reports whether key active.
+         *
+         * @param key - The keyboard key.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isKeyActive(key: Key): boolean;
+        /**
+         * Reports whether key pressed.
+         *
+         * @param key - The keyboard key.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isKeyPressed(key: Key): boolean;
+        /**
+         * Reports whether mouse button active.
+         *
+         * @param button - The mouse or controller button.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isMouseButtonActive(button: MouseButton): boolean;
+        /**
+         * Reports whether mouse button pressed.
+         *
+         * @param button - The mouse or controller button.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isMouseButtonPressed(button: MouseButton): boolean;
+
+        /**
+         * Returns text collected by the runtime's text input system.
+         *
+         * @returns The text input.
+         */
+        getTextInput(): string;
+        /**
+         * Enables text input collection.
+         */
+        startTextInput(): void;
+        /**
+         * Disables text input collection.
+         */
+        stopTextInput(): void;
+        /**
+         * Reports whether text input collection is enabled.
+         *
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isTextInputActive(): boolean;
+
+        /**
+         * Reports whether controller button pressed.
+         *
+         * @param controllerID - The runtime controller identifier.
+         * @param buttonIndex - The zero-based device button index.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isControllerButtonPressed(
+            controllerID: number,
+            buttonIndex: number,
+        ): boolean;
+        /**
+         * Returns controller axis value.
+         *
+         * @param controllerID - The runtime controller identifier.
+         * @param axisIndex - The zero-based controller axis index.
+         * @returns The controller axis value.
+         */
+        getControllerAxisValue(controllerID: number, axisIndex: number): number;
+        /**
+         * Returns controller axis pair value.
+         *
+         * @param controllerID - The runtime controller identifier.
+         * @param axisIndexX - The zero-based controller axis used for X.
+         * @param axisIndexY - The zero-based controller axis used for Y.
+         * @returns The controller axis pair value.
+         */
+        getControllerAxisPairValue(
+            controllerID: number,
+            axisIndexX: number,
+            axisIndexY: number,
+        ): Position2d;
+
+        /**
+         * Captures the mouse for relative input.
+         */
+        captureMouse(): void;
+        /**
+         * Releases mouse capture.
+         */
+        releaseMouse(): void;
+        /**
+         * Returns mouse position.
+         *
+         * @returns The mouse position.
+         */
+        getMousePosition(): Position2d;
+
+        /**
+         * Reports whether action triggered.
+         *
+         * @param name - The name used to identify the value.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isActionTriggered(name: string): boolean;
+        /**
+         * Reports whether action currently active.
+         *
+         * @param name - The name used to identify the value.
+         * @returns `true` when the condition is satisfied; otherwise `false`.
+         */
+        isActionCurrentlyActive(name: string): boolean;
+        /**
+         * Returns axis action value.
+         *
+         * @param name - The name used to identify the value.
+         * @returns The axis action value.
+         */
+        getAxisActionValue(name: string): AxisPacket;
+    };
+```
+
+## Methods
+
+### `addAction`
+
+Registers an input action and returns the registered action.
+
+```ts
+addAction(action: InputAction): InputAction;
+```
+
+### `resetActions`
+
+Clears the registered input actions.
+
+```ts
+resetActions(): void;
+```
+
+### `isKeyActive`
+
+Reports whether key active.
+
+```ts
+isKeyActive(key: Key): boolean;
+```
+
+### `isKeyPressed`
+
+Reports whether key pressed.
+
+```ts
+isKeyPressed(key: Key): boolean;
+```
+
+### `isMouseButtonActive`
+
+Reports whether mouse button active.
+
+```ts
+isMouseButtonActive(button: MouseButton): boolean;
+```
+
+### `isMouseButtonPressed`
+
+Reports whether mouse button pressed.
+
+```ts
+isMouseButtonPressed(button: MouseButton): boolean;
+```
+
+### `getTextInput`
+
+Returns text collected by the runtime's text input system.
+
+```ts
+getTextInput(): string;
+```
+
+### `startTextInput`
+
+Enables text input collection.
+
+```ts
+startTextInput(): void;
+```
+
+### `stopTextInput`
+
+Disables text input collection.
+
+```ts
+stopTextInput(): void;
+```
+
+### `isTextInputActive`
+
+Reports whether text input collection is enabled.
+
+```ts
+isTextInputActive(): boolean;
+```
+
+### `isControllerButtonPressed`
+
+Reports whether controller button pressed.
+
+```ts
+isControllerButtonPressed(
+            controllerID: number,
+            buttonIndex: number,
+        ): boolean;
+```
+
+### `getControllerAxisValue`
+
+Returns controller axis value.
+
+```ts
+getControllerAxisValue(controllerID: number, axisIndex: number): number;
+```
+
+### `getControllerAxisPairValue`
+
+Returns controller axis pair value.
+
+```ts
+getControllerAxisPairValue(
+            controllerID: number,
+            axisIndexX: number,
+            axisIndexY: number,
+        ): Position2d;
+```
+
+### `captureMouse`
+
+Captures the mouse for relative input.
+
+```ts
+captureMouse(): void;
+```
+
+### `releaseMouse`
+
+Releases mouse capture.
+
+```ts
+releaseMouse(): void;
+```
+
+### `getMousePosition`
+
+Returns mouse position.
+
+```ts
+getMousePosition(): Position2d;
+```
+
+### `isActionTriggered`
+
+Reports whether action triggered.
+
+```ts
+isActionTriggered(name: string): boolean;
+```
+
+### `isActionCurrentlyActive`
+
+Reports whether action currently active.
+
+```ts
+isActionCurrentlyActive(name: string): boolean;
+```
+
+### `getAxisActionValue`
+
+Returns axis action value.
+
+```ts
+getAxisActionValue(name: string): AxisPacket;
+```
+

@@ -1,0 +1,127 @@
+---
+title: "Biome"
+description: "Terrain appearance and height, moisture, and temperature selection settings."
+---
+**Module:** `aurora`
+
+Terrain appearance and height, moisture, and temperature selection settings.
+
+## Declaration
+
+```ts
+export class Biome { ... }
+```
+
+## Constructors
+
+Creates a new biome.
+
+```ts
+constructor(
+            name: string,
+            texture: Texture,
+            color: Color,
+            useTexture: boolean,
+        );
+```
+
+## Properties
+
+### `name`
+
+The human-readable name.
+
+```ts
+name: string;
+```
+
+### `texture`
+
+The texture used for rendering.
+
+```ts
+texture: Texture;
+```
+
+### `color`
+
+The RGBA color.
+
+```ts
+color: Color;
+```
+
+### `useTexture`
+
+Whether the texture is used instead of the fallback color.
+
+```ts
+useTexture: boolean;
+```
+
+### `minHeight`
+
+The minimum height.
+
+```ts
+minHeight: number;
+```
+
+### `maxHeight`
+
+The maximum height.
+
+```ts
+maxHeight: number;
+```
+
+### `minMoisture`
+
+The minimum moisture.
+
+```ts
+minMoisture: number;
+```
+
+### `maxMoisture`
+
+The maximum moisture.
+
+```ts
+maxMoisture: number;
+```
+
+### `minTemperature`
+
+The minimum temperature.
+
+```ts
+minTemperature: number;
+```
+
+### `maxTemperature`
+
+The maximum temperature.
+
+```ts
+maxTemperature: number;
+```
+
+### `condition`
+
+The current weather condition.
+
+```ts
+condition: BiomeFunction;
+```
+
+## Methods
+
+### `attachTexture`
+
+Attaches a texture to this object.
+
+```ts
+attachTexture(texture: Texture): void;
+```
+

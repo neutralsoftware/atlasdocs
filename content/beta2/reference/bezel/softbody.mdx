@@ -1,0 +1,180 @@
+---
+title: "Softbody"
+description: "Softbody class from bezel."
+---
+**Module:** `bezel`
+
+## Declaration
+
+```ts
+export class Softbody extends Component { ... }
+```
+
+**Extends:** `Component`
+
+## Constructors
+
+```ts
+constructor();
+```
+
+## Properties
+
+### `sendSignal`
+
+```ts
+sendSignal: string;
+```
+
+### `isSensor`
+
+```ts
+isSensor: boolean;
+```
+
+### `mass`
+
+```ts
+mass: number;
+```
+
+### `stiffness`
+
+```ts
+stiffness: number;
+```
+
+### `volumeStiffness`
+
+```ts
+volumeStiffness: number;
+```
+
+### `damping`
+
+```ts
+damping: number;
+```
+
+### `friction`
+
+```ts
+friction: number;
+```
+
+### `restitution`
+
+```ts
+restitution: number;
+```
+
+### `gravityFactor`
+
+```ts
+gravityFactor: number;
+```
+
+### `solverIterations`
+
+```ts
+solverIterations: number;
+```
+
+### `allowSleeping`
+
+```ts
+allowSleeping: boolean;
+```
+
+## Methods
+
+### `init`
+
+```ts
+override init(): void;
+```
+
+### `beforePhysics`
+
+```ts
+override beforePhysics(): void;
+```
+
+### `update`
+
+```ts
+override update(deltaTime: number): void;
+```
+
+### `clone`
+
+```ts
+clone(): Softbody;
+```
+
+### `setMass`
+
+```ts
+setMass(mass: number): void;
+```
+
+### `setStiffness`
+
+```ts
+setStiffness(stiffness: number): void;
+```
+
+### `setVolumeStiffness`
+
+```ts
+setVolumeStiffness(volumeStiffness: number): void;
+```
+
+### `setDamping`
+
+```ts
+setDamping(damping: number): void;
+```
+
+### `setFriction`
+
+```ts
+setFriction(friction: number): void;
+```
+
+### `setRestitution`
+
+```ts
+setRestitution(restitution: number): void;
+```
+
+### `setGravityFactor`
+
+```ts
+setGravityFactor(gravityFactor: number): void;
+```
+
+### `setSolverIterations`
+
+```ts
+setSolverIterations(solverIterations: number): void;
+```
+
+### `setAllowSleeping`
+
+```ts
+setAllowSleeping(allowSleeping: boolean): void;
+```
+
+### `getLinearVelocity`
+
+```ts
+getLinearVelocity(): Velocity3d;
+```
+
+### `getVelocity`
+
+```ts
+getVelocity(): Velocity3d;
+```
+

@@ -1,0 +1,28 @@
+---
+title: "aurora"
+description: "Noise, procedural terrain, and biome APIs."
+---
+`declare module "aurora"`
+
+Noise, procedural terrain, and biome APIs.
+
+## Classes
+
+- [`PerlinNoise`](/beta2/reference/aurora/perlin-noise) — Two-dimensional Perlin noise generator with optional seed.
+- [`SimplexNoise`](/beta2/reference/aurora/simplex-noise) — Two-dimensional simplex noise sampling.
+- [`WorleyNoise`](/beta2/reference/aurora/worley-noise) — Cellular noise generator configured by point count and optional seed.
+- [`FractalNoise`](/beta2/reference/aurora/fractal-noise) — Layered noise generator configured by octave count and persistence.
+- [`Noise`](/beta2/reference/aurora/noise) — Convenience entry points for the supported two-dimensional noise functions.
+- [`Biome`](/beta2/reference/aurora/biome) — Terrain appearance and height, moisture, and temperature selection settings.
+- [`Terrain`](/beta2/reference/aurora/terrain) — Terrain object created from a heightmap or procedural generator, with biome support.
+- [`TerrainGenerator`](/beta2/reference/aurora/terrain-generator) — Base class for a height function that can be applied to terrain.
+- [`HillGenerator`](/beta2/reference/aurora/hill-generator) — Procedural hill height generator configured by scale and amplitude.
+- [`MountainGenerator`](/beta2/reference/aurora/mountain-generator) — Layered mountain height generator configured by scale, amplitude, octaves, and persistence.
+- [`PlainGenerator`](/beta2/reference/aurora/plain-generator) — Procedural plain height generator configured by scale and amplitude.
+- [`IslandGenerator`](/beta2/reference/aurora/island-generator) — Procedural island height generator configured by feature count and scale.
+- [`CompoundGenerator`](/beta2/reference/aurora/compound-generator) — Terrain generator that combines multiple child generators.
+
+## Types
+
+- [`BiomeFunction`](/beta2/reference/aurora/biome-function) — Callback receiving a biome for custom biome configuration.
+

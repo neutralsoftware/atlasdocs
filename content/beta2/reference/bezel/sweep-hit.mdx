@@ -1,0 +1,77 @@
+---
+title: "SweepHit"
+description: "Contact encountered while sweeping a collider along a movement path."
+---
+**Module:** `bezel`
+
+Contact encountered while sweeping a collider along a movement path.
+
+## Declaration
+
+```ts
+export type SweepHit = {
+        /**
+         * The position in world space.
+         */
+        position: Position3d;
+        /**
+         * The normalized surface direction.
+         */
+        normal: Normal3d;
+        /**
+         * The distance.
+         */
+        distance: number;
+        /**
+         * The percentage.
+         */
+        percentage: number;
+        /**
+         * The object.
+         */
+        object: GameObject;
+    };
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `normal`
+
+The normalized surface direction.
+
+```ts
+normal: Normal3d;
+```
+
+### `distance`
+
+The distance.
+
+```ts
+distance: number;
+```
+
+### `percentage`
+
+The percentage.
+
+```ts
+percentage: number;
+```
+
+### `object`
+
+The object.
+
+```ts
+object: GameObject;
+```
+

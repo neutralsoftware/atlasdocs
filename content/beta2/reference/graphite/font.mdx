@@ -1,0 +1,82 @@
+---
+title: "Font"
+description: "Resource-backed font with atlas texture and size controls."
+---
+**Module:** `graphite`
+
+Resource-backed font with atlas texture and size controls.
+
+## Declaration
+
+```ts
+export class Font { ... }
+```
+
+## Properties
+
+### `name`
+
+The human-readable name.
+
+```ts
+name: string;
+```
+
+### `atlas`
+
+The atlas.
+
+```ts
+atlas: Texture;
+```
+
+### `size`
+
+The dimensions.
+
+```ts
+size: number;
+```
+
+### `resource`
+
+The resource backing this object.
+
+```ts
+resource: Resource;
+```
+
+### `texture`
+
+The texture used for rendering.
+
+```ts
+texture: Texture;
+```
+
+## Methods
+
+### `fromResource`
+
+Creates a value from resource.
+
+```ts
+static fromResource(resource: Resource): Font;
+```
+
+### `getFont`
+
+Returns font.
+
+```ts
+static getFont(name: string): Font;
+```
+
+### `changeSize`
+
+Change size.
+
+```ts
+changeSize(size: number): Font;
+```
+

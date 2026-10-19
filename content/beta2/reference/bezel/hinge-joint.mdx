@@ -1,0 +1,68 @@
+---
+title: "HingeJoint"
+description: "Constraint allowing rotation about a hinge axis, with optional limits and motor."
+---
+**Module:** `bezel`
+
+Constraint allowing rotation about a hinge axis, with optional limits and motor.
+
+## Declaration
+
+```ts
+export class HingeJoint extends Joint { ... }
+```
+
+**Extends:** `Joint`
+
+## Properties
+
+### `axis1`
+
+The primary hinge axis.
+
+```ts
+axis1: Normal3d;
+```
+
+### `axis2`
+
+The secondary hinge axis.
+
+```ts
+axis2: Normal3d;
+```
+
+### `angleLimits`
+
+The angle limits.
+
+```ts
+angleLimits: AngleLimits;
+```
+
+### `motor`
+
+The motor.
+
+```ts
+motor: Motor;
+```
+
+## Methods
+
+### `beforePhysics`
+
+Runs immediately before the physics simulation step.
+
+```ts
+override beforePhysics(): void;
+```
+
+### `breakJoint`
+
+Breaks the physical constraint between the joint members.
+
+```ts
+override breakJoint(): void;
+```
+

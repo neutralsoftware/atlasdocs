@@ -1,0 +1,106 @@
+---
+title: "Theme"
+description: "Shared default styles for UI element types, with access to the current theme."
+---
+**Module:** `graphite`
+
+Shared default styles for UI element types, with access to the current theme.
+
+## Declaration
+
+```ts
+export class Theme { ... }
+```
+
+## Properties
+
+### `text`
+
+The text.
+
+```ts
+text: UIStyle;
+```
+
+### `image`
+
+The image.
+
+```ts
+image: UIStyle;
+```
+
+### `textField`
+
+The text field.
+
+```ts
+textField: UIStyle;
+```
+
+### `button`
+
+The button.
+
+```ts
+button: UIStyle;
+```
+
+### `checkbox`
+
+The checkbox.
+
+```ts
+checkbox: UIStyle;
+```
+
+### `row`
+
+The row.
+
+```ts
+row: UIStyle;
+```
+
+### `column`
+
+The column.
+
+```ts
+column: UIStyle;
+```
+
+### `stack`
+
+The stack.
+
+```ts
+stack: UIStyle;
+```
+
+## Methods
+
+### `current`
+
+Returns the current shared UI theme.
+
+```ts
+static current(): Theme;
+```
+
+### `set`
+
+Replaces the current shared UI theme.
+
+```ts
+static set(theme: Theme): void;
+```
+
+### `reset`
+
+Restores the default UI theme.
+
+```ts
+static reset(): void;
+```
+

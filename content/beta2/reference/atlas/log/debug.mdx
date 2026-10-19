@@ -1,0 +1,59 @@
+---
+title: "Debug"
+description: "Writes messages to the Atlas runtime log at the selected severity."
+---
+**Module:** `atlas/log`
+
+Writes messages to the Atlas runtime log at the selected severity.
+
+## Declaration
+
+```ts
+export const Debug: {
+        /**
+         * Writes an informational message to the Atlas log.
+         *
+         * @param message - The message to write.
+         */
+        print(message: string): void;
+        /**
+         * Writes a warning message to the Atlas log.
+         *
+         * @param message - The message to write.
+         */
+        warning(message: string): void;
+        /**
+         * Writes an error message to the Atlas log.
+         *
+         * @param message - The message to write.
+         */
+        error(message: string): void;
+    };
+```
+
+## Methods
+
+### `print`
+
+Writes an informational message to the Atlas log.
+
+```ts
+print(message: string): void;
+```
+
+### `warning`
+
+Writes a warning message to the Atlas log.
+
+```ts
+warning(message: string): void;
+```
+
+### `error`
+
+Writes an error message to the Atlas log.
+
+```ts
+error(message: string): void;
+```
+

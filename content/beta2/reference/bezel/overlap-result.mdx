@@ -1,0 +1,41 @@
+---
+title: "OverlapResult"
+description: "Overlap contacts and a flag indicating whether any were found."
+---
+**Module:** `bezel`
+
+Overlap contacts and a flag indicating whether any were found.
+
+## Declaration
+
+```ts
+export type OverlapResult = {
+        /**
+         * The collection of hits.
+         */
+        hits: OverlapHit[];
+        /**
+         * Whether the query found at least one contact.
+         */
+        hitAny: boolean;
+    };
+```
+
+## Properties
+
+### `hits`
+
+The collection of hits.
+
+```ts
+hits: OverlapHit[];
+```
+
+### `hitAny`
+
+Whether the query found at least one contact.
+
+```ts
+hitAny: boolean;
+```
+

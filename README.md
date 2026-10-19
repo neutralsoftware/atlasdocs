@@ -15,6 +15,22 @@ yarn dev
 
 Open http://localhost:3000 with your browser to see the result.
 
+## Documentation versions
+
+Beta 2 Lyra lives in `content/beta2` and is the default documentation version.
+Beta 1 Vela remains available in `content/beta1`.
+
+Regenerate the Beta 2 scripting reference from its saved declaration snapshot:
+
+```bash
+bun docs:generate beta2
+```
+
+The generator uses `reference/<version>/atlas.d.ts` when present and otherwise
+uses the original `reference/atlas.d.ts`. To update a version from another
+declaration file, pass its path as a second argument. Generated reference pages
+belong under `content/<version>/reference`; author guides outside that directory.
+
 ## Explore
 
 In the project, you can see:

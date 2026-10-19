@@ -1,0 +1,77 @@
+---
+title: "Environment"
+description: "Scene-wide fog, lighting effects, and color lookup texture."
+---
+**Module:** `atlas`
+
+Scene-wide fog, lighting effects, and color lookup texture.
+
+## Declaration
+
+```ts
+export type Environment = {
+        /**
+         * The fog.
+         */
+        fog: Fog;
+        /**
+         * The volumetric lighting.
+         */
+        volumetricLighting: VolumetricLighting;
+        /**
+         * The light bloom.
+         */
+        lightBloom: LightBloomConfiguration;
+        /**
+         * The rim lighting.
+         */
+        rimLighting: RimLightingConfiguration;
+        /**
+         * The lookup texture.
+         */
+        lookupTexture: Texture;
+    };
+```
+
+## Properties
+
+### `fog`
+
+The fog.
+
+```ts
+fog: Fog;
+```
+
+### `volumetricLighting`
+
+The volumetric lighting.
+
+```ts
+volumetricLighting: VolumetricLighting;
+```
+
+### `lightBloom`
+
+The light bloom.
+
+```ts
+lightBloom: LightBloomConfiguration;
+```
+
+### `rimLighting`
+
+The rim lighting.
+
+```ts
+rimLighting: RimLightingConfiguration;
+```
+
+### `lookupTexture`
+
+The lookup texture.
+
+```ts
+lookupTexture: Texture;
+```
+

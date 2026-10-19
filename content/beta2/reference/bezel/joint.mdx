@@ -1,0 +1,100 @@
+---
+title: "Joint"
+description: "Base component for a physical constraint between two joint members."
+---
+**Module:** `bezel`
+
+Base component for a physical constraint between two joint members.
+
+## Declaration
+
+```ts
+export abstract class Joint extends Component { ... }
+```
+
+**Extends:** `Component`
+
+## Properties
+
+### `parent`
+
+The parent.
+
+```ts
+parent: JointMember;
+```
+
+### `child`
+
+The child.
+
+```ts
+child: JointMember;
+```
+
+### `space`
+
+The space.
+
+```ts
+space: Space;
+```
+
+### `anchor`
+
+The anchor.
+
+```ts
+anchor: Position3d;
+```
+
+### `breakForce`
+
+The break force.
+
+```ts
+breakForce: number;
+```
+
+### `breakTorque`
+
+The break torque.
+
+```ts
+breakTorque: number;
+```
+
+## Methods
+
+### `init`
+
+Initializes the component after it is attached.
+
+```ts
+override init(): void;
+```
+
+### `update`
+
+Updates the component for the current frame.
+
+```ts
+override update(deltaTime: number): void;
+```
+
+### `beforePhysics`
+
+Runs immediately before the physics simulation step.
+
+```ts
+abstract override beforePhysics(): void;
+```
+
+### `breakJoint`
+
+Breaks the physical constraint between the joint members.
+
+```ts
+abstract breakJoint(): void;
+```
+

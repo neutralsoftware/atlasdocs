@@ -1,0 +1,419 @@
+---
+title: "Rigidbody"
+description: "Physics component providing colliders, forces, velocities, tags, and spatial queries."
+---
+**Module:** `bezel`
+
+Physics component providing colliders, forces, velocities, tags, and spatial queries.
+
+## Declaration
+
+```ts
+export class Rigidbody extends Component { ... }
+```
+
+**Extends:** `Component`
+
+## Properties
+
+### `sendSignal`
+
+The send signal.
+
+```ts
+sendSignal: string;
+```
+
+### `isSensor`
+
+Whether the body detects contacts without producing a physical collision response.
+
+```ts
+isSensor: boolean;
+```
+
+## Methods
+
+### `atAttach`
+
+Runs when the component is attached to its parent object.
+
+```ts
+override atAttach(): void;
+```
+
+### `init`
+
+Initializes the component after it is attached.
+
+```ts
+override init(): void;
+```
+
+### `beforePhysics`
+
+Runs immediately before the physics simulation step.
+
+```ts
+override beforePhysics(): void;
+```
+
+### `update`
+
+Updates the component for the current frame.
+
+```ts
+override update(deltaTime: number): void;
+```
+
+### `clone`
+
+Creates a copy of this object.
+
+```ts
+clone(): Rigidbody;
+```
+
+### `addCollider`
+
+Adds collider.
+
+```ts
+addCollider(collider: Collider): void;
+```
+
+### `setFriction`
+
+Sets friction.
+
+```ts
+setFriction(friction: number): void;
+```
+
+### `applyForce`
+
+Applies a force to the body.
+
+```ts
+applyForce(force: Force3d): void;
+```
+
+### `applyForceAtPoint`
+
+Applies a force at the specified position, allowing an off-center force to produce torque.
+
+```ts
+applyForceAtPoint(force: Force3d, point: Position3d): void;
+```
+
+### `applyImpulse`
+
+Applies an instantaneous impulse to the body.
+
+```ts
+applyImpulse(impulse: Impulse3d): void;
+```
+
+### `setLinearVelocity`
+
+Sets linear velocity.
+
+```ts
+setLinearVelocity(velocity: Velocity3d): void;
+```
+
+### `addLinearVelocity`
+
+Adds to the body's current linear velocity.
+
+```ts
+addLinearVelocity(velocity: Velocity3d): void;
+```
+
+### `setAngularVelocity`
+
+Sets angular velocity.
+
+```ts
+setAngularVelocity(velocity: Velocity3d): void;
+```
+
+### `addAngularVelocity`
+
+Adds to the body's current angular velocity.
+
+```ts
+addAngularVelocity(velocity: Velocity3d): void;
+```
+
+### `setMaxLinearVelocity`
+
+Sets maximum linear velocity.
+
+```ts
+setMaxLinearVelocity(velocity: number): void;
+```
+
+### `setMaxAngularVelocity`
+
+Sets maximum angular velocity.
+
+```ts
+setMaxAngularVelocity(velocity: number): void;
+```
+
+### `getLinearVelocity`
+
+Returns linear velocity.
+
+```ts
+getLinearVelocity(): Velocity3d;
+```
+
+### `getAngularVelocity`
+
+Returns angular velocity.
+
+```ts
+getAngularVelocity(): Velocity3d;
+```
+
+### `getVelocity`
+
+Returns velocity.
+
+```ts
+getVelocity(): Velocity3d;
+```
+
+### `raycast`
+
+Raycast.
+
+```ts
+raycast(direction: Normal3d, maxDistance: number): RaycastResult;
+```
+
+### `raycastAll`
+
+Raycast all.
+
+```ts
+raycastAll(direction: Normal3d, maxDistance: number): RaycastResult;
+```
+
+### `raycastWorld`
+
+Raycast world.
+
+```ts
+raycastWorld(
+            origin: Position3d,
+            direction: Normal3d,
+            maxDistance: number,
+        ): RaycastResult;
+```
+
+### `raycastWorldAll`
+
+Raycast world all.
+
+```ts
+raycastWorldAll(
+            origin: Position3d,
+            direction: Normal3d,
+            maxDistance: number,
+        ): RaycastResult;
+```
+
+### `raycastTagged`
+
+Raycast tagged.
+
+```ts
+raycastTagged(
+            tags: string[],
+            direction: Normal3d,
+            maxDistance: number,
+        ): RaycastResult;
+```
+
+### `raycastTaggedAll`
+
+Raycast tagged all.
+
+```ts
+raycastTaggedAll(
+            tags: string[],
+            direction: Normal3d,
+            maxDistance: number,
+        ): RaycastResult;
+```
+
+### `overlap`
+
+Overlap.
+
+```ts
+overlap(): OverlapResult;
+```
+
+### `overlapWithCollider`
+
+Overlap with collider.
+
+```ts
+overlapWithCollider(collider: Collider): OverlapResult;
+```
+
+### `overlapWithColliderWorld`
+
+Overlap with collider world.
+
+```ts
+overlapWithColliderWorld(
+            collider: Collider,
+            position: Position3d,
+        ): OverlapResult;
+```
+
+### `predictMovementWithCollider`
+
+Predict movement with collider.
+
+```ts
+predictMovementWithCollider(
+            endPosition: Position3d,
+            collider: Collider,
+        ): SweepResult;
+```
+
+### `predictMovement`
+
+Predict movement.
+
+```ts
+predictMovement(endPosition: Position3d): SweepResult;
+```
+
+### `predictMovementWithColliderWorld`
+
+Predict movement with collider world.
+
+```ts
+predictMovementWithColliderWorld(
+            startPosition: Position3d,
+            endPosition: Position3d,
+            collider: Collider,
+        ): SweepResult;
+```
+
+### `predictMovementWorld`
+
+Predict movement world.
+
+```ts
+predictMovementWorld(
+            startPosition: Position3d,
+            endPosition: Position3d,
+        ): SweepResult;
+```
+
+### `predictMovementWithColliderAll`
+
+Predict movement with collider all.
+
+```ts
+predictMovementWithColliderAll(
+            endPosition: Position3d,
+            collider: Collider,
+        ): SweepResult;
+```
+
+### `predictMovementAll`
+
+Predict movement all.
+
+```ts
+predictMovementAll(endPosition: Position3d): SweepResult;
+```
+
+### `predictMovementWithColliderAllWorld`
+
+Predict movement with collider all world.
+
+```ts
+predictMovementWithColliderAllWorld(
+            startPosition: Position3d,
+            endPosition: Position3d,
+            collider: Collider,
+        ): SweepResult;
+```
+
+### `predictMovementAllWorld`
+
+Predict movement all world.
+
+```ts
+predictMovementAllWorld(
+            startPosition: Position3d,
+            endPosition: Position3d,
+        ): SweepResult;
+```
+
+### `hasTag`
+
+Reports whether this value has tag.
+
+```ts
+hasTag(tag: string): boolean;
+```
+
+### `addTag`
+
+Adds tag.
+
+```ts
+addTag(tag: string): void;
+```
+
+### `removeTag`
+
+Removes tag.
+
+```ts
+removeTag(tag: string): void;
+```
+
+### `setDamping`
+
+Sets damping.
+
+```ts
+setDamping(linearDamping: number, angularDamping: number): void;
+```
+
+### `setMass`
+
+Sets mass.
+
+```ts
+setMass(mass: number): void;
+```
+
+### `setRestituition`
+
+Sets collision restitution (bounciness); the method name retains its existing spelling.
+
+```ts
+setRestituition(restitution: number): void;
+```
+
+### `setMotionType`
+
+Selects a static, dynamically simulated, or kinematic body.
+
+```ts
+setMotionType(motionType: "Static" | "Dynamic" | "Kinematic"): void;
+```
+

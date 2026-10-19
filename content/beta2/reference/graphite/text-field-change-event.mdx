@@ -1,0 +1,53 @@
+---
+title: "TextFieldChangeEvent"
+description: "Text field state supplied to a change callback."
+---
+**Module:** `graphite`
+
+Text field state supplied to a change callback.
+
+## Declaration
+
+```ts
+export type TextFieldChangeEvent = {
+        /**
+         * The text.
+         */
+        text: string;
+        /**
+         * The cursor position.
+         */
+        cursorPosition: number;
+        /**
+         * Whether the text field has keyboard focus.
+         */
+        focused: boolean;
+    };
+```
+
+## Properties
+
+### `text`
+
+The text.
+
+```ts
+text: string;
+```
+
+### `cursorPosition`
+
+The cursor position.
+
+```ts
+cursorPosition: number;
+```
+
+### `focused`
+
+Whether the text field has keyboard focus.
+
+```ts
+focused: boolean;
+```
+

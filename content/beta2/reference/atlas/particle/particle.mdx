@@ -1,0 +1,101 @@
+---
+title: "Particle"
+description: "Particle simulation state including remaining lifetime, velocity, appearance, and activity."
+---
+**Module:** `atlas/particle`
+
+Particle simulation state including remaining lifetime, velocity, appearance, and activity.
+
+## Declaration
+
+```ts
+export type Particle = {
+        /**
+         * The position in world space.
+         */
+        position: Position3d;
+        /**
+         * The velocity.
+         */
+        velocity: Magnitude3d;
+        /**
+         * The RGBA color.
+         */
+        color: Color;
+        /**
+         * The particle's remaining lifetime, in seconds.
+         */
+        lifetime: number;
+        /**
+         * The particle's total lifetime, in seconds.
+         */
+        maxLifetime: number;
+        /**
+         * The dimensions.
+         */
+        size: number;
+        /**
+         * Whether this particle is active.
+         */
+        active: boolean;
+    };
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `velocity`
+
+The velocity.
+
+```ts
+velocity: Magnitude3d;
+```
+
+### `color`
+
+The RGBA color.
+
+```ts
+color: Color;
+```
+
+### `lifetime`
+
+The particle's remaining lifetime, in seconds.
+
+```ts
+lifetime: number;
+```
+
+### `maxLifetime`
+
+The particle's total lifetime, in seconds.
+
+```ts
+maxLifetime: number;
+```
+
+### `size`
+
+The dimensions.
+
+```ts
+size: number;
+```
+
+### `active`
+
+Whether this particle is active.
+
+```ts
+active: boolean;
+```
+

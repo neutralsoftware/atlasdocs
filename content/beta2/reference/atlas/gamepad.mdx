@@ -1,0 +1,82 @@
+---
+title: "Gamepad"
+description: "Connected gamepad access, trigger creation, and vibration control."
+---
+**Module:** `atlas`
+
+Connected gamepad access, trigger creation, and vibration control.
+
+## Declaration
+
+```ts
+export class Gamepad { ... }
+```
+
+## Properties
+
+### `controllerId`
+
+The runtime controller identifier.
+
+```ts
+controllerId: number;
+```
+
+### `name`
+
+The human-readable name.
+
+```ts
+name: string;
+```
+
+### `connected`
+
+Whether the input device is currently connected.
+
+```ts
+connected: boolean;
+```
+
+## Methods
+
+### `getAxisTrigger`
+
+Returns axis trigger.
+
+```ts
+getAxisTrigger(axis: ControllerAxis): AxisTrigger;
+```
+
+### `getGlobalAxisTrigger`
+
+Creates an axis binding without selecting a specific controller.
+
+```ts
+static getGlobalAxisTrigger(axis: ControllerAxis): AxisTrigger;
+```
+
+### `getButtonTrigger`
+
+Returns button trigger.
+
+```ts
+getButtonTrigger(button: ControllerButton): Trigger;
+```
+
+### `getGlobalButtonTrigger`
+
+Creates a button binding without selecting a specific controller.
+
+```ts
+static getGlobalButtonTrigger(button: ControllerButton): Trigger;
+```
+
+### `runble`
+
+Requests controller vibration. The method name retains the spelling used by this declaration.
+
+```ts
+runble(strength: number, duration: number): void;
+```
+

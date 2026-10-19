@@ -1,0 +1,66 @@
+---
+title: "Cubemap"
+description: "Cube texture assembled from face resources, with helpers for updating face colors."
+---
+**Module:** `atlas/graphics`
+
+Cube texture assembled from face resources, with helpers for updating face colors.
+
+## Declaration
+
+```ts
+export class Cubemap { ... }
+```
+
+## Constructors
+
+Creates a new cubemap.
+
+```ts
+constructor(resources: Resource[]);
+```
+
+## Properties
+
+### `resources`
+
+The resources in this group.
+
+```ts
+resources: Resource[];
+```
+
+### `id`
+
+The runtime identifier for this object.
+
+```ts
+id: number;
+```
+
+## Methods
+
+### `getAverageColor`
+
+Returns average color.
+
+```ts
+getAverageColor(): Color;
+```
+
+### `fromResourceGroup`
+
+Creates a value from resource group.
+
+```ts
+static fromResourceGroup(resourceGroup: ResourceGroup): Cubemap | null;
+```
+
+### `updateWithColors`
+
+Update with colors.
+
+```ts
+updateWithColors(colors: Color[]): void;
+```
+

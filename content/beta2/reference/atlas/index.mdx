@@ -1,0 +1,66 @@
+---
+title: "atlas"
+description: "Scene, object, component, resource, camera, and window APIs."
+---
+`declare module "atlas"`
+
+Scene, object, component, resource, camera, and window APIs.
+
+## Submodules
+
+- [`atlas/audio`](/beta2/reference/atlas/audio)
+- [`atlas/graphics`](/beta2/reference/atlas/graphics)
+- [`atlas/input`](/beta2/reference/atlas/input)
+- [`atlas/log`](/beta2/reference/atlas/log)
+- [`atlas/particle`](/beta2/reference/atlas/particle)
+- [`atlas/units`](/beta2/reference/atlas/units)
+
+## Types
+
+- [`Fog`](/beta2/reference/atlas/fog) — Fog color and intensity used by the scene environment.
+- [`VolumetricLighting`](/beta2/reference/atlas/volumetric-lighting) — Controls volumetric light scattering and its accumulation parameters.
+- [`LightBloomConfiguration`](/beta2/reference/atlas/light-bloom-configuration) — Brightness threshold, filter radius, and sample budget for light bloom.
+- [`RimLightingConfiguration`](/beta2/reference/atlas/rim-lighting-configuration) — Color and strength of the rim-lighting effect.
+- [`Environment`](/beta2/reference/atlas/environment) — Scene-wide fog, lighting effects, and color lookup texture.
+- [`ViewInformation`](/beta2/reference/atlas/view-information) — Camera position, target, and timing information supplied to frame-dependent delegates.
+- [`WindowConfiguration`](/beta2/reference/atlas/window-configuration) — Window geometry, presentation flags, and rendering configuration for windowed mode.
+- [`VideoMode`](/beta2/reference/atlas/video-mode) — Monitor resolution in pixels and refresh rate in hertz.
+- [`Controller`](/beta2/reference/atlas/controller) — Type alias for Gamepad.
+- [`ControllerID`](/beta2/reference/atlas/controller-id) — Device descriptor returned by Window.getControllers; isJoystick distinguishes joystick devices.
+
+## Classes
+
+- [`Scene`](/beta2/reference/atlas/scene) — Access to the active scene, its lighting, atmosphere, camera, and window.
+- [`Component`](/beta2/reference/atlas/component) — Base class for behavior attached to a GameObject. Override lifecycle and event hooks to implement scripts.
+- [`Material`](/beta2/reference/atlas/material) — Physically based surface properties. Defaults include white albedo, metallic 0, roughness 0.5, and AO 1.
+- [`CoreVertex`](/beta2/reference/atlas/core-vertex) — Mesh vertex with position, color, UV coordinates, and a tangent-space basis.
+- [`Instance`](/beta2/reference/atlas/instance) — A transform for an instance of a CoreObject. Transform methods commit changes to the runtime.
+- [`GameObject`](/beta2/reference/atlas/game-object) — Base class for scene objects with a transform, visibility, and attached components.
+- [`UIObject`](/beta2/reference/atlas/uiobject) — Base class for UI elements with screen-space positioning and measured size.
+- [`CoreObject`](/beta2/reference/atlas/core-object) — Renderable mesh with vertices, indices, textures, material, and optional instances.
+- [`Model`](/beta2/reference/atlas/model) — A resource-backed model containing multiple CoreObjects.
+- [`Resource`](/beta2/reference/atlas/resource) — Reference to a named asset and its resource type.
+- [`ResourceGroup`](/beta2/reference/atlas/resource-group) — Named collection of resources with lookup by resource name.
+- [`Camera`](/beta2/reference/atlas/camera) — Active camera controls for projection, orientation, movement, and depth of field.
+- [`Monitor`](/beta2/reference/atlas/monitor) — Connected display information and supported video modes.
+- [`Gamepad`](/beta2/reference/atlas/gamepad) — Connected gamepad access, trigger creation, and vibration control.
+- [`Joystick`](/beta2/reference/atlas/joystick) — Joystick access using device-specific axis and button indices.
+- [`Window`](/beta2/reference/atlas/window) — Active runtime window: scene objects, input, audio, display configuration, and frame timing.
+- [`Subdivision`](/beta2/reference/atlas/subdivision)
+- [`Cloth`](/beta2/reference/atlas/cloth)
+
+## Enums
+
+- [`ResourceType`](/beta2/reference/atlas/resource-type) — Asset category used when loading or looking up a resource.
+- [`ControllerAxis`](/beta2/reference/atlas/controller-axis) — Logical gamepad axes, including paired sticks and individual axis selections.
+- [`ControllerButton`](/beta2/reference/atlas/controller-button) — Standard gamepad button identifiers.
+- [`NintendoControllerButton`](/beta2/reference/atlas/nintendo-controller-button) — Button identifiers using Nintendo controller labels.
+- [`SonyControllerButton`](/beta2/reference/atlas/sony-controller-button) — Button identifiers using Sony controller labels.
+- [`SubdivisionScheme`](/beta2/reference/atlas/subdivision-scheme)
+- [`ClothBendType`](/beta2/reference/atlas/cloth-bend-type)
+- [`AnchorPoint`](/beta2/reference/atlas/anchor-point)
+
+## Values
+
+- [`CONTROLLER_UNDEFINED`](/beta2/reference/atlas/controller-undefined) — Sentinel used by global controller triggers to avoid selecting a specific controller.
+

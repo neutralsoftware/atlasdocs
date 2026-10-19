@@ -1,0 +1,45 @@
+---
+title: "graphite"
+description: "UI elements, layouts, fonts, styles, and themes."
+---
+`declare module "graphite"`
+
+UI elements, layouts, fonts, styles, and themes.
+
+## Classes
+
+- [`Image`](/beta2/reference/graphite/image) — Textured UI element with size, tint, and styling.
+- [`TextField`](/beta2/reference/graphite/text-field) — Editable text input with focus, cursor, placeholder, and change callbacks.
+- [`Button`](/beta2/reference/graphite/button) — Clickable text button with hover, enabled state, and click callback support.
+- [`Checkbox`](/beta2/reference/graphite/checkbox) — Toggleable checkbox with a label and change callback support.
+- [`Column`](/beta2/reference/graphite/column) — Vertical layout of UI children with spacing, padding, alignment, and an anchor.
+- [`Row`](/beta2/reference/graphite/row) — Horizontal layout of UI children with spacing, padding, alignment, and an anchor.
+- [`Stack`](/beta2/reference/graphite/stack) — Overlapping layout of UI children with horizontal and vertical alignment.
+- [`UIStyleVariant`](/beta2/reference/graphite/uistyle-variant) — Optional style overrides for one state; setter methods support chaining.
+- [`UIStyle`](/beta2/reference/graphite/uistyle) — Collection of visual overrides for normal and interactive states.
+- [`Theme`](/beta2/reference/graphite/theme) — Shared default styles for UI element types, with access to the current theme.
+- [`Font`](/beta2/reference/graphite/font) — Resource-backed font with atlas texture and size controls.
+- [`Text`](/beta2/reference/graphite/text) — UI text rendered with a font, color, screen position, and optional style.
+
+## Types
+
+- [`TextFieldChangeEvent`](/beta2/reference/graphite/text-field-change-event) — Text field state supplied to a change callback.
+- [`ButtonClickEvent`](/beta2/reference/graphite/button-click-event) — Button label supplied to a click callback.
+- [`CheckboxToggleEvent`](/beta2/reference/graphite/checkbox-toggle-event) — Checkbox label and checked state supplied to a toggle callback.
+- [`UIStyleStateSnapshot`](/beta2/reference/graphite/uistyle-state-snapshot) — Current interaction flags used when resolving a UI style.
+- [`UIResolvedStyle`](/beta2/reference/graphite/uiresolved-style) — Concrete visual properties produced by style resolution.
+- [`Character`](/beta2/reference/graphite/character) — Glyph dimensions, bearing, advance, and texture atlas UV bounds.
+- [`FontAtlas`](/beta2/reference/graphite/font-atlas) — Map from character strings to glyph metrics and atlas coordinates.
+
+## Namespaces
+
+- [`TextField`](/beta2/reference/graphite/text-field-namespace) — Callback types associated with TextField.
+- [`Button`](/beta2/reference/graphite/button-namespace) — Callback types associated with Button.
+- [`Checkbox`](/beta2/reference/graphite/checkbox-namespace) — Callback types associated with Checkbox.
+
+## Enums
+
+- [`ElementAlignment`](/beta2/reference/graphite/element-alignment) — Alignment of children within a layout.
+- [`LayoutAnchor`](/beta2/reference/graphite/layout-anchor) — Anchor used to place a layout relative to its position.
+- [`UIStyleState`](/beta2/reference/graphite/uistyle-state) — Interaction state selecting a style variant.
+

@@ -1,17 +1,27 @@
 import { Project, Node } from "ts-morph";
+import { existsSync } from "node:fs";
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const version = process.argv[2];
 
 if (!version) {
-    console.error("Usage: bun docs:generate <version>");
+    console.error("Usage: bun docs:generate <version> [declarations]");
     console.error("Example: bun docs:generate beta1");
     process.exit(1);
 }
 
-const INPUT = path.resolve("reference/atlas.d.ts");
+const versionInput = path.resolve("reference", version, "atlas.d.ts");
+const INPUT = path.resolve(
+    process.argv[3] ??
+        (existsSync(versionInput) ? versionInput : "reference/atlas.d.ts"),
+);
 const OUTPUT = path.resolve("content", version, "reference");
+
+function referenceUrl(directory: string): string {
+    const relative = path.relative(OUTPUT, directory).split(path.sep).join("/");
+    return `/${version}/reference${relative ? `/${relative}` : ""}`;
+}
 
 const project = new Project({
     skipAddingFilesFromTsConfig: true,
@@ -467,7 +477,7 @@ async function generateNamespace(
         index += `${docs.description}\n\n`;
     }
 
-    index += renderSymbolIndex(body.getStatements(), ".");
+    index += renderSymbolIndex(body.getStatements(), referenceUrl(directory));
 
     await writePage(
         path.join(directory, "index.mdx"),
@@ -712,13 +722,13 @@ async function generateModule(module: any) {
         for (const child of directChildren) {
             const childName = child.split("/").at(-1)!;
 
-            index += `- [\`${child}\`](./${slugify(childName)})\n`;
+            index += `- [\`${child}\`](${referenceUrl(directory)}/${slugify(childName)})\n`;
         }
 
         index += "\n";
     }
 
-    index += renderSymbolIndex(body.getStatements(), ".");
+    index += renderSymbolIndex(body.getStatements(), referenceUrl(directory));
 
     await writePage(
         path.join(directory, "index.mdx"),
@@ -760,7 +770,7 @@ for (const name of topLevelModules) {
     const module = moduleMap.get(name)!;
     const docs = getDocs(module);
 
-    rootIndex += `- [\`${name}\`](./${slugify(name)})`;
+    rootIndex += `- [\`${name}\`](${referenceUrl(OUTPUT)}/${slugify(name)})`;
 
     if (docs.description) {
         rootIndex += ` — ${shortDescription(docs.description)}`;

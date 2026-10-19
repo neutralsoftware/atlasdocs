@@ -1,0 +1,137 @@
+---
+title: "AxisPacket"
+description: "Axis action sample containing value-based input and motion deltas with flags identifying the available sources."
+---
+**Module:** `atlas/input`
+
+Axis action sample containing value-based input and motion deltas with flags identifying the available sources.
+
+## Declaration
+
+```ts
+export type AxisPacket = {
+        /**
+         * The horizontal motion delta.
+         */
+        deltaX: number;
+        /**
+         * The vertical motion delta.
+         */
+        deltaY: number;
+        /**
+         * The X.
+         */
+        x: number;
+        /**
+         * The Y.
+         */
+        y: number;
+        /**
+         * The horizontal value-based input.
+         */
+        valueX: number;
+        /**
+         * The vertical value-based input.
+         */
+        valueY: number;
+        /**
+         * The horizontal delta-based input.
+         */
+        inputDeltaX: number;
+        /**
+         * The vertical delta-based input.
+         */
+        inputDeltaY: number;
+        /**
+         * Whether value-based input contributed to this sample.
+         */
+        hasValueInput: boolean;
+        /**
+         * Whether delta-based input contributed to this sample.
+         */
+        hasDeltaInput: boolean;
+    };
+```
+
+## Properties
+
+### `deltaX`
+
+The horizontal motion delta.
+
+```ts
+deltaX: number;
+```
+
+### `deltaY`
+
+The vertical motion delta.
+
+```ts
+deltaY: number;
+```
+
+### `x`
+
+The X.
+
+```ts
+x: number;
+```
+
+### `y`
+
+The Y.
+
+```ts
+y: number;
+```
+
+### `valueX`
+
+The horizontal value-based input.
+
+```ts
+valueX: number;
+```
+
+### `valueY`
+
+The vertical value-based input.
+
+```ts
+valueY: number;
+```
+
+### `inputDeltaX`
+
+The horizontal delta-based input.
+
+```ts
+inputDeltaX: number;
+```
+
+### `inputDeltaY`
+
+The vertical delta-based input.
+
+```ts
+inputDeltaY: number;
+```
+
+### `hasValueInput`
+
+Whether value-based input contributed to this sample.
+
+```ts
+hasValueInput: boolean;
+```
+
+### `hasDeltaInput`
+
+Whether delta-based input contributed to this sample.
+
+```ts
+hasDeltaInput: boolean;
+```
+

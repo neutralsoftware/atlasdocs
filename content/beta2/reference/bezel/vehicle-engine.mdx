@@ -1,0 +1,77 @@
+---
+title: "VehicleEngine"
+description: "Engine torque, RPM limits, inertia, and angular damping."
+---
+**Module:** `bezel`
+
+Engine torque, RPM limits, inertia, and angular damping.
+
+## Declaration
+
+```ts
+export type VehicleEngine = {
+        /**
+         * The maximum torque.
+         */
+        maxTorque: number;
+        /**
+         * The minimum RPM.
+         */
+        minRPM: number;
+        /**
+         * The maximum RPM.
+         */
+        maxRPM: number;
+        /**
+         * The inertia.
+         */
+        inertia: number;
+        /**
+         * The angular damping.
+         */
+        angularDamping: number;
+    };
+```
+
+## Properties
+
+### `maxTorque`
+
+The maximum torque.
+
+```ts
+maxTorque: number;
+```
+
+### `minRPM`
+
+The minimum RPM.
+
+```ts
+minRPM: number;
+```
+
+### `maxRPM`
+
+The maximum RPM.
+
+```ts
+maxRPM: number;
+```
+
+### `inertia`
+
+The inertia.
+
+```ts
+inertia: number;
+```
+
+### `angularDamping`
+
+The angular damping.
+
+```ts
+angularDamping: number;
+```
+

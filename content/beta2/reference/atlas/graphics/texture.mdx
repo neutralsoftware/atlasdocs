@@ -1,0 +1,149 @@
+---
+title: "Texture"
+description: "GPU texture loaded from a resource or created procedurally."
+---
+**Module:** `atlas/graphics`
+
+GPU texture loaded from a resource or created procedurally.
+
+## Declaration
+
+```ts
+export class Texture { ... }
+```
+
+## Properties
+
+### `type`
+
+The category or discriminator for this value.
+
+```ts
+type: TextureType;
+```
+
+### `resource`
+
+The resource backing this object.
+
+```ts
+resource: Resource;
+```
+
+### `width`
+
+The width.
+
+```ts
+width: number;
+```
+
+### `height`
+
+The height.
+
+```ts
+height: number;
+```
+
+### `channels`
+
+The channels.
+
+```ts
+channels: number;
+```
+
+### `id`
+
+The runtime identifier for this object.
+
+```ts
+id: number;
+```
+
+### `borderColor`
+
+The border color.
+
+```ts
+borderColor: Color;
+```
+
+## Methods
+
+### `fromResource`
+
+Creates a value from resource.
+
+```ts
+static fromResource(
+            resource: Resource | string,
+            type: TextureType,
+        ): Texture;
+```
+
+### `createEmpty`
+
+Creates empty.
+
+```ts
+static createEmpty(
+            width: number,
+            height: number,
+            type: TextureType,
+            borderColor?: Color,
+        ): Texture;
+```
+
+### `createColor`
+
+Creates color.
+
+```ts
+static createColor(
+            color: Color,
+            type: TextureType,
+            width: number,
+            height: number,
+        ): Texture;
+```
+
+### `createCheckerboard`
+
+Creates checkerboard.
+
+```ts
+createCheckerboard(
+            width: number,
+            height: number,
+            checkSize: number,
+            color1: Color,
+            color2: Color,
+        ): void;
+```
+
+### `createDoubleCheckerboard`
+
+Creates double checkerboard.
+
+```ts
+createDoubleCheckerboard(
+            width: number,
+            height: number,
+            checkSizeBig: number,
+            checkSizeSmall: number,
+            color1: Color,
+            color2: Color,
+            color3: Color,
+        ): void;
+```
+
+### `displayToWindow`
+
+Display to window.
+
+```ts
+displayToWindow(): void;
+```
+

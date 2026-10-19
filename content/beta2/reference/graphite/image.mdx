@@ -1,0 +1,127 @@
+---
+title: "Image"
+description: "Textured UI element with size, tint, and styling."
+---
+**Module:** `graphite`
+
+Textured UI element with size, tint, and styling.
+
+## Declaration
+
+```ts
+export class Image extends UIObject { ... }
+```
+
+**Extends:** `UIObject`
+
+## Constructors
+
+Creates a new image.
+
+```ts
+constructor();
+```
+
+Creates a new image.
+
+```ts
+constructor(
+            texture: Texture,
+            size: Size2d,
+            position: Position2d,
+            tint: Color,
+        );
+```
+
+## Properties
+
+### `texture`
+
+The texture used for rendering.
+
+```ts
+texture: Texture;
+```
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `size`
+
+The dimensions.
+
+```ts
+size: Size2d;
+```
+
+### `tint`
+
+The tint.
+
+```ts
+tint: Color;
+```
+
+## Methods
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+override getSize(): Size2d;
+```
+
+### `getScreenPosition`
+
+Returns the UI element's screen-space position.
+
+```ts
+override getScreenPosition(): Position2d;
+```
+
+### `setScreenPosition`
+
+Sets the UI element's screen-space position.
+
+```ts
+override setScreenPosition(position: Position2d): void;
+```
+
+### `style`
+
+Returns the element's style.
+
+```ts
+style(): UIStyle;
+```
+
+### `setStyle`
+
+Applies a style to the element.
+
+```ts
+setStyle(style: UIStyle): Image;
+```
+
+### `setTexture`
+
+Sets texture.
+
+```ts
+setTexture(texture: Texture): void;
+```
+
+### `setSize`
+
+Sets size.
+
+```ts
+setSize(size: Size2d): void;
+```
+

@@ -1,0 +1,274 @@
+---
+title: "Atmosphere"
+description: "Day/night cycle, sky colors, celestial lighting, weather, and clouds."
+---
+**Module:** `hydra`
+
+Day/night cycle, sky colors, celestial lighting, weather, and clouds.
+
+## Declaration
+
+```ts
+export class Atmosphere { ... }
+```
+
+## Properties
+
+### `timeOfDay`
+
+The time of day.
+
+```ts
+timeOfDay: number;
+```
+
+### `secondsPerHour`
+
+The seconds per hour.
+
+```ts
+secondsPerHour: number;
+```
+
+### `wind`
+
+The wind direction and strength.
+
+```ts
+wind: Magnitude3d;
+```
+
+### `weatherDelegate`
+
+The callback used to compute the current weather state.
+
+```ts
+weatherDelegate: WeatherDelegate;
+```
+
+### `clouds`
+
+The cloud system, when clouds have been added.
+
+```ts
+clouds?: Clouds;
+```
+
+### `sunColor`
+
+The sun color.
+
+```ts
+sunColor: Color;
+```
+
+### `moonColor`
+
+The moon color.
+
+```ts
+moonColor: Color;
+```
+
+### `sunSize`
+
+The sun size.
+
+```ts
+sunSize: number;
+```
+
+### `moonSize`
+
+The moon size.
+
+```ts
+moonSize: number;
+```
+
+### `sunTintStrength`
+
+The sun tint strength.
+
+```ts
+sunTintStrength: number;
+```
+
+### `moonTintStrength`
+
+The moon tint strength.
+
+```ts
+moonTintStrength: number;
+```
+
+### `starIntensity`
+
+The star intensity.
+
+```ts
+starIntensity: number;
+```
+
+### `cycle`
+
+Whether the atmosphere advances its time-of-day cycle automatically.
+
+```ts
+cycle: boolean;
+```
+
+## Methods
+
+### `enable`
+
+Enable.
+
+```ts
+enable(): void;
+```
+
+### `disable`
+
+Disable.
+
+```ts
+disable(): void;
+```
+
+### `isEnabled`
+
+Reports whether enabled.
+
+```ts
+isEnabled(): boolean;
+```
+
+### `enableWeather`
+
+Enables weather.
+
+```ts
+enableWeather(): void;
+```
+
+### `disableWeather`
+
+Disables weather.
+
+```ts
+disableWeather(): void;
+```
+
+### `getNormalizedTime`
+
+Returns normalized time.
+
+```ts
+getNormalizedTime(): number;
+```
+
+### `getSunAngle`
+
+Returns sun angle.
+
+```ts
+getSunAngle(): Magnitude3d;
+```
+
+### `getMoonAngle`
+
+Returns moon angle.
+
+```ts
+getMoonAngle(): Magnitude3d;
+```
+
+### `getLightIntensity`
+
+Returns light intensity.
+
+```ts
+getLightIntensity(): number;
+```
+
+### `getLightColor`
+
+Returns light color.
+
+```ts
+getLightColor(): Color;
+```
+
+### `getSkyboxColors`
+
+Returns skybox colors.
+
+```ts
+getSkyboxColors(): Color[];
+```
+
+### `createSkyCubemap`
+
+Creates a sky cubemap with the requested face size.
+
+```ts
+createSkyCubemap(size: number): Cubemap;
+```
+
+### `updateSkyCubemap`
+
+Updates an existing cubemap with the current sky colors.
+
+```ts
+updateSkyCubemap(cubemap: Cubemap): void;
+```
+
+### `castShadowsFromSunlight`
+
+Cast shadows from sunlight.
+
+```ts
+castShadowsFromSunlight(resolution: number): void;
+```
+
+### `useGlobalLight`
+
+Configures the use of global light.
+
+```ts
+useGlobalLight(): void;
+```
+
+### `isDaytime`
+
+Reports whether daytime.
+
+```ts
+isDaytime(): boolean;
+```
+
+### `setTime`
+
+Sets the atmosphere clock using hours, minutes, and seconds.
+
+```ts
+setTime(hours: number, minutes: number, seconds: number): void;
+```
+
+### `addClouds`
+
+Creates clouds using the supplied noise frequency and division count.
+
+```ts
+addClouds(frequency: number, numDivisions: number): void;
+```
+
+### `resetRuntimeState`
+
+Resets runtime state to its initial state.
+
+```ts
+resetRuntimeState(): void;
+```
+

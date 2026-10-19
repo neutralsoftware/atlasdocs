@@ -1,0 +1,77 @@
+---
+title: "Trigger"
+description: "Digital input binding. Use a factory to populate the fields corresponding to its type."
+---
+**Module:** `atlas/input`
+
+Digital input binding. Use a factory to populate the fields corresponding to its type.
+
+## Declaration
+
+```ts
+export class Trigger { ... }
+```
+
+## Properties
+
+### `type`
+
+The category or discriminator for this value.
+
+```ts
+type: TriggerType;
+```
+
+### `mouseButton`
+
+The optional mouse button.
+
+```ts
+mouseButton?: MouseButton;
+```
+
+### `key`
+
+The optional key.
+
+```ts
+key?: Key;
+```
+
+### `controllerButton`
+
+The optional controller button.
+
+```ts
+controllerButton?: ControllerButtonTrigger;
+```
+
+## Methods
+
+### `fromKey`
+
+Creates a value from key.
+
+```ts
+static fromKey(key: Key): Trigger;
+```
+
+### `fromMouseButton`
+
+Creates a value from mouse button.
+
+```ts
+static fromMouseButton(mouseButton: MouseButton): Trigger;
+```
+
+### `fromControllerButton`
+
+Creates a value from controller button.
+
+```ts
+static fromControllerButton(
+            controllerID: number,
+            buttonIndex: number,
+        ): Trigger;
+```
+

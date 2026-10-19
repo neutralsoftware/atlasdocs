@@ -1,0 +1,151 @@
+---
+title: "Row"
+description: "Horizontal layout of UI children with spacing, padding, alignment, and an anchor."
+---
+**Module:** `graphite`
+
+Horizontal layout of UI children with spacing, padding, alignment, and an anchor.
+
+## Declaration
+
+```ts
+export class Row extends UIObject { ... }
+```
+
+**Extends:** `UIObject`
+
+## Constructors
+
+Creates a new row.
+
+```ts
+constructor(position: Position2d);
+```
+
+Creates a new row.
+
+```ts
+constructor(
+            children: UIObject[],
+            spacing: number,
+            padding: Size2d,
+            position: Position2d,
+        );
+```
+
+## Properties
+
+### `spacing`
+
+The spacing.
+
+```ts
+spacing: number;
+```
+
+### `maxSize`
+
+The maximum size.
+
+```ts
+maxSize: Size2d;
+```
+
+### `padding`
+
+The padding.
+
+```ts
+padding: Size2d;
+```
+
+### `children`
+
+The child elements managed by this layout.
+
+```ts
+children: UIObject[];
+```
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `alignment`
+
+The alignment.
+
+```ts
+alignment: ElementAlignment;
+```
+
+### `anchor`
+
+The anchor.
+
+```ts
+anchor: LayoutAnchor;
+```
+
+### `style`
+
+The style applied to this layout.
+
+```ts
+style: UIStyle;
+```
+
+## Methods
+
+### `addChild`
+
+Appends a child element to the layout.
+
+```ts
+addChild(child: UIObject): void;
+```
+
+### `setChildren`
+
+Replaces the layout's child elements.
+
+```ts
+setChildren(children: UIObject[]): void;
+```
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+override getSize(): Size2d;
+```
+
+### `getScreenPosition`
+
+Returns the UI element's screen-space position.
+
+```ts
+override getScreenPosition(): Position2d;
+```
+
+### `setScreenPosition`
+
+Sets the UI element's screen-space position.
+
+```ts
+override setScreenPosition(position: Position2d): void;
+```
+
+### `setStyle`
+
+Applies a style to the element.
+
+```ts
+setStyle(style: UIStyle): Column;
+```
+

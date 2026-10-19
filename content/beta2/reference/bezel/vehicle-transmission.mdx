@@ -1,0 +1,125 @@
+---
+title: "VehicleTransmission"
+description: "Forward/reverse gear ratios, clutch behavior, and shift timing."
+---
+**Module:** `bezel`
+
+Forward/reverse gear ratios, clutch behavior, and shift timing.
+
+## Declaration
+
+```ts
+export type VehicleTransmission = {
+        /**
+         * The mode.
+         */
+        mode: VehicleTransmissionMode;
+        /**
+         * The collection of gear ratios.
+         */
+        gearRatios: number[];
+        /**
+         * The collection of reverse gear ratios.
+         */
+        reverseGearRatios: number[];
+        /**
+         * The switch time.
+         */
+        switchTime: number;
+        /**
+         * The clutch release time.
+         */
+        clutchReleaseTime: number;
+        /**
+         * The switch latency.
+         */
+        switchLatency: number;
+        /**
+         * The shift up RPM.
+         */
+        shiftUpRPM: number;
+        /**
+         * The shift down RPM.
+         */
+        shiftDownRPM: number;
+        /**
+         * The clutch strength.
+         */
+        clutchStrength: number;
+    };
+```
+
+## Properties
+
+### `mode`
+
+The mode.
+
+```ts
+mode: VehicleTransmissionMode;
+```
+
+### `gearRatios`
+
+The collection of gear ratios.
+
+```ts
+gearRatios: number[];
+```
+
+### `reverseGearRatios`
+
+The collection of reverse gear ratios.
+
+```ts
+reverseGearRatios: number[];
+```
+
+### `switchTime`
+
+The switch time.
+
+```ts
+switchTime: number;
+```
+
+### `clutchReleaseTime`
+
+The clutch release time.
+
+```ts
+clutchReleaseTime: number;
+```
+
+### `switchLatency`
+
+The switch latency.
+
+```ts
+switchLatency: number;
+```
+
+### `shiftUpRPM`
+
+The shift up RPM.
+
+```ts
+shiftUpRPM: number;
+```
+
+### `shiftDownRPM`
+
+The shift down RPM.
+
+```ts
+shiftDownRPM: number;
+```
+
+### `clutchStrength`
+
+The clutch strength.
+
+```ts
+clutchStrength: number;
+```
+

@@ -1,0 +1,58 @@
+---
+title: "ResourceGroup"
+description: "Named collection of resources with lookup by resource name."
+---
+**Module:** `atlas`
+
+Named collection of resources with lookup by resource name.
+
+## Declaration
+
+```ts
+export class ResourceGroup { ... }
+```
+
+## Constructors
+
+Creates a new resource group.
+
+```ts
+constructor(resources: Resource[], name: string);
+```
+
+## Properties
+
+### `resources`
+
+The resources in this group.
+
+```ts
+resources: Resource[];
+```
+
+### `name`
+
+The human-readable name.
+
+```ts
+name: string;
+```
+
+## Methods
+
+### `addResource`
+
+Adds resource.
+
+```ts
+addResource(resource: Resource): void;
+```
+
+### `getResourceByName`
+
+Returns the first resource with this name, or null if none exists.
+
+```ts
+getResourceByName(name: string): Resource | null;
+```
+

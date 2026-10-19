@@ -1,0 +1,34 @@
+---
+title: "HillGenerator"
+description: "Procedural hill height generator configured by scale and amplitude."
+---
+**Module:** `aurora`
+
+Procedural hill height generator configured by scale and amplitude.
+
+## Declaration
+
+```ts
+export class HillGenerator extends TerrainGenerator { ... }
+```
+
+**Extends:** `TerrainGenerator`
+
+## Constructors
+
+Creates a new hill generator.
+
+```ts
+constructor(scale: number, amplitude: number);
+```
+
+## Methods
+
+### `generateHeight`
+
+Samples the procedural terrain height at the supplied coordinates.
+
+```ts
+override generateHeight(x: number, y: number): number;
+```
+

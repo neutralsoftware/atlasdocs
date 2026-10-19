@@ -1,0 +1,79 @@
+---
+title: "CoreVertex"
+description: "Mesh vertex with position, color, UV coordinates, and a tangent-space basis."
+---
+**Module:** `atlas`
+
+Mesh vertex with position, color, UV coordinates, and a tangent-space basis.
+
+## Declaration
+
+```ts
+export class CoreVertex { ... }
+```
+
+## Constructors
+
+Creates a new core vertex.
+
+```ts
+constructor(
+            position?: Position3d,
+            color?: Color,
+            textureCoord?: Position2d,
+            normal?: Normal3d,
+            tangent?: Normal3d,
+            bitangent?: Normal3d,
+        );
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `color`
+
+The RGBA color.
+
+```ts
+color: Color;
+```
+
+### `textureCoord`
+
+The texture coord.
+
+```ts
+textureCoord: Position2d;
+```
+
+### `normal`
+
+The normalized surface direction.
+
+```ts
+normal: Normal3d;
+```
+
+### `tangent`
+
+The tangent.
+
+```ts
+tangent: Normal3d;
+```
+
+### `bitangent`
+
+The bitangent.
+
+```ts
+bitangent: Normal3d;
+```
+

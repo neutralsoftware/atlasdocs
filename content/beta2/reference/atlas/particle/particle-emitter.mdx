@@ -1,0 +1,228 @@
+---
+title: "ParticleEmitter"
+description: "Particle system with a fixed capacity, configurable spawning, and optional texturing."
+---
+**Module:** `atlas/particle`
+
+Particle system with a fixed capacity, configurable spawning, and optional texturing.
+
+## Declaration
+
+```ts
+export class ParticleEmitter extends GameObject { ... }
+```
+
+**Extends:** `GameObject`
+
+## Constructors
+
+Creates a new particle emitter.
+
+```ts
+constructor(maxParticles: number);
+```
+
+## Properties
+
+### `settings`
+
+The settings.
+
+```ts
+settings: ParticleSettings;
+```
+
+## Methods
+
+### `attachTexture`
+
+Attaches a texture to this object.
+
+```ts
+override attachTexture(texture: Texture): void;
+```
+
+### `setColor`
+
+Updates the color used by this object.
+
+```ts
+setColor(color: Color): void;
+```
+
+### `enableTexture`
+
+Enables texture.
+
+```ts
+enableTexture(): void;
+```
+
+### `disableTexture`
+
+Disables texture.
+
+```ts
+disableTexture(): void;
+```
+
+### `setPosition`
+
+Sets the position to an absolute value.
+
+```ts
+override setPosition(position: Position3d): void;
+```
+
+### `move`
+
+Translates by the supplied offset.
+
+```ts
+override move(position: Position3d): void;
+```
+
+### `getPosition`
+
+Returns the current position.
+
+```ts
+getPosition(): Position3d;
+```
+
+### `setEmissionType`
+
+Sets emission type.
+
+```ts
+setEmissionType(type: ParticleEmissionType): void;
+```
+
+### `setDirection`
+
+Sets the particle emission direction.
+
+```ts
+setDirection(direction: Magnitude3d): void;
+```
+
+### `setSpawnRadius`
+
+Sets spawn radius.
+
+```ts
+setSpawnRadius(radius: number): void;
+```
+
+### `setSpawnRate`
+
+Sets spawn rate.
+
+```ts
+setSpawnRate(rate: number): void;
+```
+
+### `setParticleSettings`
+
+Replaces the emitter's particle settings and sends them to the runtime.
+
+```ts
+setParticleSettings(settings: ParticleSettings): void;
+```
+
+### `emitOnce`
+
+Emit once.
+
+```ts
+emitOnce(): void;
+```
+
+### `emitContinuous`
+
+Emit continuous.
+
+```ts
+emitContinuous(): void;
+```
+
+### `startEmission`
+
+Starts particle emission.
+
+```ts
+startEmission(): void;
+```
+
+### `stopEmission`
+
+Stops spawning new particles.
+
+```ts
+stopEmission(): void;
+```
+
+### `emitBurst`
+
+Requests emission of the specified number of particles.
+
+```ts
+emitBurst(count: number): void;
+```
+
+### `setRotation`
+
+This transform operation is unsupported by particle emitters and has no effect.
+
+```ts
+override setRotation(rotation: Rotation3d): void;
+```
+
+### `setScale`
+
+This transform operation is unsupported by particle emitters and has no effect.
+
+```ts
+override setScale(scale: Scale3d): void;
+```
+
+### `lookAt`
+
+This transform operation is unsupported by particle emitters and has no effect.
+
+```ts
+override lookAt(target: Position3d, up?: Normal3d): void;
+```
+
+### `rotate`
+
+This transform operation is unsupported by particle emitters and has no effect.
+
+```ts
+override rotate(rotation: Rotation3d): void;
+```
+
+### `scaleBy`
+
+This transform operation is unsupported by particle emitters and has no effect.
+
+```ts
+override scaleBy(scale: Scale3d): void;
+```
+
+### `show`
+
+Makes the object visible.
+
+```ts
+override show(): void;
+```
+
+### `hide`
+
+Makes the object invisible.
+
+```ts
+override hide(): void;
+```
+

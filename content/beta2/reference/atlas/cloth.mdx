@@ -1,0 +1,132 @@
+---
+title: "Cloth"
+description: "Cloth class from atlas."
+---
+**Module:** `atlas`
+
+## Declaration
+
+```ts
+export class Cloth extends Component { ... }
+```
+
+**Extends:** `Component`
+
+## Properties
+
+### `mass`
+
+```ts
+mass: number;
+```
+
+### `stretchCompliance`
+
+```ts
+stretchCompliance: number;
+```
+
+### `shearCompliance`
+
+```ts
+shearCompliance: number;
+```
+
+### `bendCompliance`
+
+```ts
+bendCompliance: number;
+```
+
+### `damping`
+
+```ts
+damping: number;
+```
+
+### `friction`
+
+```ts
+friction: number;
+```
+
+### `restitution`
+
+```ts
+restitution: number;
+```
+
+### `gravityFactor`
+
+```ts
+gravityFactor: number;
+```
+
+### `solverIterations`
+
+```ts
+solverIterations: number;
+```
+
+### `allowSleeping`
+
+```ts
+allowSleeping: boolean;
+```
+
+### `doubleSided`
+
+```ts
+doubleSided: boolean;
+```
+
+### `vertexRadius`
+
+```ts
+vertexRadius: number;
+```
+
+### `windInfluence`
+
+```ts
+windInfluence: number;
+```
+
+### `bendType`
+
+```ts
+bendType: ClothBendType;
+```
+
+### `anchors`
+
+```ts
+anchors: AnchorPoint[];
+```
+
+## Methods
+
+### `init`
+
+```ts
+override init(): void;
+```
+
+### `beforePhysics`
+
+```ts
+override beforePhysics(): void;
+```
+
+### `update`
+
+```ts
+override update(deltaTime: number): void;
+```
+
+### `clone`
+
+```ts
+clone(): Cloth;
+```
+

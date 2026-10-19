@@ -1,0 +1,92 @@
+---
+title: "VehicleSettings"
+description: "Vehicle axes, wheel configurations, controller settings, and stability limits."
+---
+**Module:** `bezel`
+
+Vehicle axes, wheel configurations, controller settings, and stability limits.
+
+## Declaration
+
+```ts
+export type VehicleSettings = {
+        /**
+         * The up.
+         */
+        up: Normal3d;
+        /**
+         * The forward.
+         */
+        forward: Normal3d;
+
+        /**
+         * The maximum pitch roll angle deg.
+         */
+        maxPitchRollAngleDeg: number;
+
+        /**
+         * The collection of wheels.
+         */
+        wheels: VehicleWheelSettings[];
+        /**
+         * The controller.
+         */
+        controller: VehicleControllerSettings;
+
+        /**
+         * The maximum slop angle deg.
+         */
+        maxSlopAngleDeg: number;
+    };
+```
+
+## Properties
+
+### `up`
+
+The up.
+
+```ts
+up: Normal3d;
+```
+
+### `forward`
+
+The forward.
+
+```ts
+forward: Normal3d;
+```
+
+### `maxPitchRollAngleDeg`
+
+The maximum pitch roll angle deg.
+
+```ts
+maxPitchRollAngleDeg: number;
+```
+
+### `wheels`
+
+The collection of wheels.
+
+```ts
+wheels: VehicleWheelSettings[];
+```
+
+### `controller`
+
+The controller.
+
+```ts
+controller: VehicleControllerSettings;
+```
+
+### `maxSlopAngleDeg`
+
+The maximum slop angle deg.
+
+```ts
+maxSlopAngleDeg: number;
+```
+

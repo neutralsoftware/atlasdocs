@@ -1,0 +1,77 @@
+---
+title: "Character"
+description: "Glyph dimensions, bearing, advance, and texture atlas UV bounds."
+---
+**Module:** `graphite`
+
+Glyph dimensions, bearing, advance, and texture atlas UV bounds.
+
+## Declaration
+
+```ts
+export type Character = {
+        /**
+         * The dimensions.
+         */
+        size: Size2d;
+        /**
+         * The bearing.
+         */
+        bearing: Position2d;
+        /**
+         * The advance.
+         */
+        advance: number;
+        /**
+         * The UV minimum.
+         */
+        uvMin: Position2d;
+        /**
+         * The UV maximum.
+         */
+        uvMax: Position2d;
+    };
+```
+
+## Properties
+
+### `size`
+
+The dimensions.
+
+```ts
+size: Size2d;
+```
+
+### `bearing`
+
+The bearing.
+
+```ts
+bearing: Position2d;
+```
+
+### `advance`
+
+The advance.
+
+```ts
+advance: number;
+```
+
+### `uvMin`
+
+The UV minimum.
+
+```ts
+uvMin: Position2d;
+```
+
+### `uvMax`
+
+The UV maximum.
+
+```ts
+uvMax: Position2d;
+```
+

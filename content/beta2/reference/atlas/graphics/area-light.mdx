@@ -1,0 +1,174 @@
+---
+title: "AreaLight"
+description: "Oriented area light with dimensions, emission range, and optional two-sided emission."
+---
+**Module:** `atlas/graphics`
+
+Oriented area light with dimensions, emission range, and optional two-sided emission.
+
+## Declaration
+
+```ts
+export class AreaLight { ... }
+```
+
+## Constructors
+
+Creates a new area light.
+
+```ts
+constructor(
+            position?: Position3d,
+            right?: Magnitude3d,
+            up?: Magnitude3d,
+            size?: Size2d,
+            color?: Color,
+            shineColor?: Color,
+            intensity?: number,
+            range?: number,
+            angle?: number,
+            castsBothSides?: boolean,
+            rotation?: Rotation3d,
+        );
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `right`
+
+The right.
+
+```ts
+right: Magnitude3d;
+```
+
+### `up`
+
+The up.
+
+```ts
+up: Magnitude3d;
+```
+
+### `size`
+
+The dimensions.
+
+```ts
+size: Size2d;
+```
+
+### `color`
+
+The RGBA color.
+
+```ts
+color: Color;
+```
+
+### `shineColor`
+
+The shine color.
+
+```ts
+shineColor: Color;
+```
+
+### `intensity`
+
+The effect intensity.
+
+```ts
+intensity: number;
+```
+
+### `range`
+
+The range.
+
+```ts
+range: number;
+```
+
+### `angle`
+
+The angle.
+
+```ts
+angle: number;
+```
+
+### `castsBothSides`
+
+Whether the area light emits from both faces.
+
+```ts
+castsBothSides: boolean;
+```
+
+### `rotation`
+
+The Euler rotation in degrees.
+
+```ts
+rotation: Rotation3d;
+```
+
+## Methods
+
+### `getNormal`
+
+Returns normal.
+
+```ts
+getNormal(): Magnitude3d;
+```
+
+### `setColor`
+
+Updates the color used by this object.
+
+```ts
+setColor(color: Color): void;
+```
+
+### `setRotation`
+
+Replaces the rotation.
+
+```ts
+setRotation(rotation: Rotation3d): void;
+```
+
+### `rotate`
+
+Applies an incremental rotation.
+
+```ts
+rotate(delta: Rotation3d): void;
+```
+
+### `createDebugObject`
+
+Creates a visual representation of the light for debugging.
+
+```ts
+createDebugObject(): void;
+```
+
+### `castShadows`
+
+Enables shadow casting with the requested shadow-map resolution.
+
+```ts
+castShadows(resolution: number): void;
+```
+

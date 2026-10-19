@@ -1,0 +1,65 @@
+---
+title: "OverlapHit"
+description: "Overlap contact information. penerationAxis retains the spelling used by this API."
+---
+**Module:** `bezel`
+
+Overlap contact information. penerationAxis retains the spelling used by this API.
+
+## Declaration
+
+```ts
+export type OverlapHit = {
+        /**
+         * The contact point.
+         */
+        contactPoint: Position3d;
+        /**
+         * The peneration axis.
+         */
+        penerationAxis: Point3d;
+        /**
+         * The penetration depth.
+         */
+        penetrationDepth: number;
+        /**
+         * The object.
+         */
+        object: GameObject;
+    };
+```
+
+## Properties
+
+### `contactPoint`
+
+The contact point.
+
+```ts
+contactPoint: Position3d;
+```
+
+### `penerationAxis`
+
+The peneration axis.
+
+```ts
+penerationAxis: Point3d;
+```
+
+### `penetrationDepth`
+
+The penetration depth.
+
+```ts
+penetrationDepth: number;
+```
+
+### `object`
+
+The object.
+
+```ts
+object: GameObject;
+```
+

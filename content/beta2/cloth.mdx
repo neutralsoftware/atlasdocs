@@ -1,0 +1,48 @@
+---
+title: Cloth
+description: Create anchored fabric with bending, collisions, and atmospheric wind.
+icon: Flag
+---
+
+Cloth is a component for deforming a triangle mesh through Bezel Jolt. Use it for flags, curtains, and other thin surfaces. Author it in the Inspector on an object backed by a `CoreObject` mesh.
+
+## Prepare the mesh
+
+Start with a triangulated surface containing enough vertices to bend. A plane made from only two triangles has too little detail for convincing fabric. Use [Subdivision](/beta2/subdivision) to add detail before simulating, and begin with a low level while tuning.
+
+Add **Cloth** from the Inspector's component menu. Let Atlas initialize and advance the simulation when the scene runs.
+
+## Anchor the fabric
+
+The `anchors` list fixes selected mesh regions. Available positions are Top Left, Top Center, Top Right, Center Left, Center, Center Right, Bottom Left, Bottom Center, and Bottom Right.
+
+For a hanging curtain, start with Top Left and Top Right. For freely falling fabric, leave the anchor list empty. Check the mesh orientation when choosing which edge should remain fixed.
+
+## Tune the simulation
+
+| Setting | Purpose |
+| --- | --- |
+| `mass` | Total cloth mass |
+| `stretchCompliance` | Flexibility of stretch constraints |
+| `shearCompliance` | Flexibility of shear constraints |
+| `bendCompliance` | Flexibility of bending constraints |
+| `bendType` | None, Distance, or Dihedral bending |
+| `damping` | Reduces persistent motion |
+| `friction` and `restitution` | Contact sliding and bounce |
+| `gravityFactor` | Scales gravity for the cloth |
+| `solverIterations` | Constraint solver work per step |
+| `vertexRadius` | Collision thickness around cloth vertices |
+| `doubleSided` | Controls the cloth's double-sided configuration |
+| `allowSleeping` | Allows settled fabric to stop active simulation |
+
+Lower compliance makes a constraint stiffer. Increase iterations only after checking mesh scale and density. A very dense surface increases simulation and vertex-upload work even when the cloth appears motionless.
+
+Use rigidbody colliders for surfaces the cloth should touch. Give thin surfaces a sensible `vertexRadius`, then inspect contacts in play mode.
+
+## Add wind
+
+Cloth receives wind from the current scene's enabled atmosphere. Configure the atmosphere's wind, then adjust `windInfluence` on the Cloth component. Set it to `0` to remove the wind contribution or begin with `1` for the default influence.
+
+Wind is applied before the physics step. Changing a transform every frame can conflict with the simulated motion; use anchors to hold the fabric in place.
+
+See the declared [Cloth settings](/beta2/reference/atlas/cloth), [AnchorPoint](/beta2/reference/atlas/anchor-point), and [ClothBendType](/beta2/reference/atlas/cloth-bend-type) for exact names. Use the editor workflow for Cloth authoring.

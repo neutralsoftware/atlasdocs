@@ -1,0 +1,272 @@
+---
+title: "TextField"
+description: "Editable text input with focus, cursor, placeholder, and change callbacks."
+---
+**Module:** `graphite`
+
+Editable text input with focus, cursor, placeholder, and change callbacks.
+
+## Declaration
+
+```ts
+export class TextField extends UIObject { ... }
+```
+
+**Extends:** `UIObject`
+
+## Constructors
+
+Creates a new text field.
+
+```ts
+constructor();
+```
+
+Creates a new text field.
+
+```ts
+constructor(
+            font: Font,
+            maximumWidth: number,
+            position: Position2d,
+            text: string,
+            placeholder: string,
+        );
+```
+
+## Properties
+
+### `text`
+
+The text.
+
+```ts
+text: string;
+```
+
+### `placeholder`
+
+The placeholder.
+
+```ts
+placeholder: string;
+```
+
+### `font`
+
+The font.
+
+```ts
+font: Font;
+```
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `fontSize`
+
+The font size.
+
+```ts
+fontSize: number;
+```
+
+### `padding`
+
+The padding.
+
+```ts
+padding: Size2d;
+```
+
+### `maximumWidth`
+
+The maximum width.
+
+```ts
+maximumWidth: number;
+```
+
+### `textColor`
+
+The text color.
+
+```ts
+textColor: Color;
+```
+
+### `placeholderColor`
+
+The placeholder color.
+
+```ts
+placeholderColor: Color;
+```
+
+### `backgroundColor`
+
+The background color.
+
+```ts
+backgroundColor: Color;
+```
+
+### `borderColor`
+
+The border color.
+
+```ts
+borderColor: Color;
+```
+
+### `focusedBorderColor`
+
+The focused border color.
+
+```ts
+focusedBorderColor: Color;
+```
+
+### `cursorColor`
+
+The cursor color.
+
+```ts
+cursorColor: Color;
+```
+
+## Methods
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+override getSize(): Size2d;
+```
+
+### `getScreenPosition`
+
+Returns the UI element's screen-space position.
+
+```ts
+override getScreenPosition(): Position2d;
+```
+
+### `setScreenPosition`
+
+Sets the UI element's screen-space position.
+
+```ts
+override setScreenPosition(position: Position2d): void;
+```
+
+### `getText`
+
+Returns text.
+
+```ts
+getText(): string;
+```
+
+### `isFocused`
+
+Reports whether focused.
+
+```ts
+isFocused(): boolean;
+```
+
+### `getCursorIndex`
+
+Returns cursor index.
+
+```ts
+getCursorIndex(): number;
+```
+
+### `style`
+
+Returns the element's style.
+
+```ts
+style(): UIStyle;
+```
+
+### `setText`
+
+Sets text.
+
+```ts
+setText(text: string): TextField;
+```
+
+### `setPlaceholder`
+
+Sets placeholder.
+
+```ts
+setPlaceholder(placeholder: string): TextField;
+```
+
+### `setPadding`
+
+Sets padding.
+
+```ts
+setPadding(padding: Size2d): TextField;
+```
+
+### `setMaximumWidth`
+
+Sets maximum width.
+
+```ts
+setMaximumWidth(width: number): TextField;
+```
+
+### `setFontSize`
+
+Sets font size.
+
+```ts
+setFontSize(size: number): TextField;
+```
+
+### `setStyle`
+
+Applies a style to the element.
+
+```ts
+setStyle(style: UIStyle): TextField;
+```
+
+### `setOnChange`
+
+Registers the text-change callback and returns this text field for chaining.
+
+```ts
+setOnChange(callback: TextField.ChangeCallback): TextField;
+```
+
+### `focus`
+
+Gives keyboard focus to the text field.
+
+```ts
+focus(): void;
+```
+
+### `blur`
+
+Removes keyboard focus from the text field.
+
+```ts
+blur(): void;
+```
+

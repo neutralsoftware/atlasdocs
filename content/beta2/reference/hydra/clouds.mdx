@@ -1,0 +1,154 @@
+---
+title: "Clouds"
+description: "Volumetric cloud noise and rendering controls, including density, lighting steps, and wind."
+---
+**Module:** `hydra`
+
+Volumetric cloud noise and rendering controls, including density, lighting steps, and wind.
+
+## Declaration
+
+```ts
+export class Clouds { ... }
+```
+
+## Constructors
+
+Creates a new clouds.
+
+```ts
+constructor(frequency: number, numDivisions: number);
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `size`
+
+The dimensions.
+
+```ts
+size: Size3d;
+```
+
+### `scale`
+
+The scale along each axis.
+
+```ts
+scale: number;
+```
+
+### `offset`
+
+The offset.
+
+```ts
+offset: Position3d;
+```
+
+### `density`
+
+The density.
+
+```ts
+density: number;
+```
+
+### `densityMultiplier`
+
+The density multiplier.
+
+```ts
+densityMultiplier: number;
+```
+
+### `absorption`
+
+The absorption.
+
+```ts
+absorption: number;
+```
+
+### `scattering`
+
+The scattering.
+
+```ts
+scattering: number;
+```
+
+### `phase`
+
+The phase.
+
+```ts
+phase: number;
+```
+
+### `clusterStrength`
+
+The cluster strength.
+
+```ts
+clusterStrength: number;
+```
+
+### `primaryStepCount`
+
+The primary step count.
+
+```ts
+primaryStepCount: number;
+```
+
+### `lightStepCount`
+
+The light step count.
+
+```ts
+lightStepCount: number;
+```
+
+### `lightStepMultiplier`
+
+The light step multiplier.
+
+```ts
+lightStepMultiplier: number;
+```
+
+### `minStepLength`
+
+The minimum step length.
+
+```ts
+minStepLength: number;
+```
+
+### `wind`
+
+The wind direction and strength.
+
+```ts
+wind: Force3d;
+```
+
+## Methods
+
+### `getCloudTexture`
+
+Returns cloud texture.
+
+```ts
+getCloudTexture(size: number): number;
+```
+

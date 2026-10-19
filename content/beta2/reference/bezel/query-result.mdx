@@ -1,0 +1,65 @@
+---
+title: "QueryResult"
+description: "Physics query payload. Inspect operation before reading the corresponding result field."
+---
+**Module:** `bezel`
+
+Physics query payload. Inspect operation before reading the corresponding result field.
+
+## Declaration
+
+```ts
+export type QueryResult = {
+        /**
+         * The operation.
+         */
+        operation: QueryOperation;
+        /**
+         * The optional raycast result.
+         */
+        raycastResult?: RaycastResult;
+        /**
+         * The optional overlap result.
+         */
+        overlapResult?: OverlapResult;
+        /**
+         * The optional sweep result.
+         */
+        sweepResult?: SweepResult;
+    };
+```
+
+## Properties
+
+### `operation`
+
+The operation.
+
+```ts
+operation: QueryOperation;
+```
+
+### `raycastResult`
+
+The optional raycast result.
+
+```ts
+raycastResult?: RaycastResult;
+```
+
+### `overlapResult`
+
+The optional overlap result.
+
+```ts
+overlapResult?: OverlapResult;
+```
+
+### `sweepResult`
+
+The optional sweep result.
+
+```ts
+sweepResult?: SweepResult;
+```
+

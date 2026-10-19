@@ -1,0 +1,52 @@
+---
+title: "bezel"
+description: "Physics bodies, constraints, vehicles, and spatial query results."
+---
+`declare module "bezel"`
+
+Physics bodies, constraints, vehicles, and spatial query results.
+
+## Types
+
+- [`RaycastHit`](/beta2/reference/bezel/raycast-hit) — Ray intersection information, including the hit object and surface normal.
+- [`RaycastResult`](/beta2/reference/bezel/raycast-result) — Ray query hits and nearest-hit information; hit is null when no closest hit exists.
+- [`OverlapHit`](/beta2/reference/bezel/overlap-hit) — Overlap contact information. penerationAxis retains the spelling used by this API.
+- [`OverlapResult`](/beta2/reference/bezel/overlap-result) — Overlap contacts and a flag indicating whether any were found.
+- [`SweepHit`](/beta2/reference/bezel/sweep-hit) — Contact encountered while sweeping a collider along a movement path.
+- [`SweepResult`](/beta2/reference/bezel/sweep-result) — Movement sweep contacts, nearest contact, and resulting end position.
+- [`QueryResult`](/beta2/reference/bezel/query-result) — Physics query payload. Inspect operation before reading the corresponding result field.
+- [`WorldBody`](/beta2/reference/bezel/world-body) — World attachment marker type used as a joint endpoint.
+- [`JointMember`](/beta2/reference/bezel/joint-member) — An object or world attachment used as one endpoint of a joint.
+- [`Spring`](/beta2/reference/bezel/spring) — Optional spring behavior with parameters interpreted according to mode.
+- [`AngleLimits`](/beta2/reference/bezel/angle-limits) — Optional minimum and maximum joint angles.
+- [`Motor`](/beta2/reference/bezel/motor) — Optional joint motor with force and torque limits.
+- [`VehicleWheelSettings`](/beta2/reference/bezel/vehicle-wheel-settings) — Wheel geometry, suspension, steering, and braking parameters.
+- [`VehicleDifferential`](/beta2/reference/bezel/vehicle-differential) — Torque distribution and differential settings for a pair of wheel indices.
+- [`VehicleEngine`](/beta2/reference/bezel/vehicle-engine) — Engine torque, RPM limits, inertia, and angular damping.
+- [`VehicleTransmission`](/beta2/reference/bezel/vehicle-transmission) — Forward/reverse gear ratios, clutch behavior, and shift timing.
+- [`VehicleControllerSettings`](/beta2/reference/bezel/vehicle-controller-settings) — Engine, transmission, and differential configuration for a vehicle.
+- [`VehicleSettings`](/beta2/reference/bezel/vehicle-settings) — Vehicle axes, wheel configurations, controller settings, and stability limits.
+- [`CapsuleCollider`](/beta2/reference/bezel/capsule-collider) — Capsule collision shape specified by radius and height.
+- [`BoxCollider`](/beta2/reference/bezel/box-collider) — Box collision shape specified by its three-dimensional size.
+- [`SphereCollider`](/beta2/reference/bezel/sphere-collider) — Sphere collision shape specified by radius.
+- [`MeshCollider`](/beta2/reference/bezel/mesh-collider) — Mesh collision shape descriptor.
+- [`Collider`](/beta2/reference/bezel/collider) — Supported collision shape descriptors for rigidbodies and physics queries.
+
+## Enums
+
+- [`QueryOperation`](/beta2/reference/bezel/query-operation) — Identifies the physics query represented by a QueryResult.
+- [`SpringMode`](/beta2/reference/bezel/spring-mode) — Selects frequency/damping-ratio or stiffness/damping spring configuration.
+- [`Space`](/beta2/reference/bezel/space) — Coordinate space used for joint configuration.
+- [`VehicleTransmissionMode`](/beta2/reference/bezel/vehicle-transmission-mode) — Automatic or manual vehicle gear selection.
+
+## Classes
+
+- [`Joint`](/beta2/reference/bezel/joint) — Base component for a physical constraint between two joint members.
+- [`FixedJoint`](/beta2/reference/bezel/fixed-joint) — Constraint that fixes the relative transform of its two members.
+- [`HingeJoint`](/beta2/reference/bezel/hinge-joint) — Constraint allowing rotation about a hinge axis, with optional limits and motor.
+- [`SpringJoint`](/beta2/reference/bezel/spring-joint) — Distance constraint with spring behavior and optional length limits.
+- [`Vehicle`](/beta2/reference/bezel/vehicle) — Physics vehicle component with driving inputs and configurable wheels and drivetrain.
+- [`Rigidbody`](/beta2/reference/bezel/rigidbody) — Physics component providing colliders, forces, velocities, tags, and spatial queries.
+- [`Softbody`](/beta2/reference/bezel/softbody)
+- [`Sensor`](/beta2/reference/bezel/sensor) — Rigidbody initialized as a sensor for detecting contacts and sending signals.
+

@@ -1,0 +1,178 @@
+---
+title: "Camera"
+description: "Active camera controls for projection, orientation, movement, and depth of field."
+---
+**Module:** `atlas`
+
+Active camera controls for projection, orientation, movement, and depth of field.
+
+## Declaration
+
+```ts
+export class Camera { ... }
+```
+
+## Constructors
+
+Creates a new camera.
+
+```ts
+constructor();
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `target`
+
+The point toward which the camera is oriented.
+
+```ts
+target: Point3d;
+```
+
+### `fov`
+
+Perspective field of view in degrees.
+
+```ts
+fov: number;
+```
+
+### `nearClip`
+
+The near clip.
+
+```ts
+nearClip: number;
+```
+
+### `farClip`
+
+The far clip.
+
+```ts
+farClip: number;
+```
+
+### `orthographicSize`
+
+The orthographic size.
+
+```ts
+orthographicSize: number;
+```
+
+### `movementSpeed`
+
+The movement speed.
+
+```ts
+movementSpeed: number;
+```
+
+### `mouseSensitivity`
+
+The mouse sensitivity.
+
+```ts
+mouseSensitivity: number;
+```
+
+### `controllerLookSensitivity`
+
+The controller look sensitivity.
+
+```ts
+controllerLookSensitivity: number;
+```
+
+### `lookSmoothness`
+
+The look smoothness.
+
+```ts
+lookSmoothness: number;
+```
+
+### `useOrthographic`
+
+Whether the camera uses orthographic projection.
+
+```ts
+useOrthographic: boolean;
+```
+
+### `focusDepth`
+
+The focus depth.
+
+```ts
+focusDepth: number;
+```
+
+### `focusRange`
+
+The focus range.
+
+```ts
+focusRange: number;
+```
+
+## Methods
+
+### `move`
+
+Translates by the supplied offset.
+
+```ts
+move(offset: Position3d): void;
+```
+
+### `setPosition`
+
+Sets the position to an absolute value.
+
+```ts
+setPosition(position: Position3d): void;
+```
+
+### `setPositionKeepingOrientation`
+
+Moves the camera while preserving its viewing orientation.
+
+```ts
+setPositionKeepingOrientation(position: Position3d): void;
+```
+
+### `lookAt`
+
+Orients toward the target position.
+
+```ts
+lookAt(target: Point3d, up?: Normal3d): void;
+```
+
+### `moveTo`
+
+Move to.
+
+```ts
+moveTo(target: Point3d, speed: number): void;
+```
+
+### `getDirection`
+
+Returns direction.
+
+```ts
+getDirection(): Normal3d;
+```
+
