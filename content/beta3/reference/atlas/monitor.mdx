@@ -1,0 +1,82 @@
+---
+title: "Monitor"
+description: "Connected display information and supported video modes."
+---
+**Module:** `atlas`
+
+Connected display information and supported video modes.
+
+## Declaration
+
+```ts
+export class Monitor { ... }
+```
+
+## Properties
+
+### `monitorId`
+
+The monitor identifier.
+
+```ts
+monitorId: number;
+```
+
+### `primary`
+
+Whether this is the primary monitor.
+
+```ts
+primary: boolean;
+```
+
+## Methods
+
+### `queryVideoModes`
+
+Query video modes.
+
+```ts
+queryVideoModes(): VideoMode[];
+```
+
+### `getCurrentVideoMode`
+
+Returns current video mode.
+
+```ts
+getCurrentVideoMode(): VideoMode;
+```
+
+### `getPhysicalSize`
+
+Returns the physical display dimensions in millimeters.
+
+```ts
+getPhysicalSize(): Size2d;
+```
+
+### `getPosition`
+
+Returns the current position.
+
+```ts
+getPosition(): Position2d;
+```
+
+### `getContentScale`
+
+Returns content scale.
+
+```ts
+getContentScale(): number;
+```
+
+### `getName`
+
+Returns name.
+
+```ts
+getName(): string;
+```
+

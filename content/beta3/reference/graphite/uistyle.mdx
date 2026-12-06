@@ -1,0 +1,72 @@
+---
+title: "UIStyle"
+description: "Collection of visual overrides for normal and interactive states."
+---
+**Module:** `graphite`
+
+Collection of visual overrides for normal and interactive states.
+
+## Declaration
+
+```ts
+export class UIStyle { ... }
+```
+
+## Methods
+
+### `normal`
+
+Normal.
+
+```ts
+normal(): UIStyleVariant;
+```
+
+### `hovered`
+
+Hovered.
+
+```ts
+hovered(): UIStyleVariant;
+```
+
+### `pressed`
+
+Pressed.
+
+```ts
+pressed(): UIStyleVariant;
+```
+
+### `disabled`
+
+Disables d.
+
+```ts
+disabled(): UIStyleVariant;
+```
+
+### `focused`
+
+Focused.
+
+```ts
+focused(): UIStyleVariant;
+```
+
+### `checked`
+
+Checked.
+
+```ts
+checked(): UIStyleVariant;
+```
+
+### `variant`
+
+Returns the style variant associated with the selected interaction state.
+
+```ts
+variant(state: UIStyleState): UIStyleVariant;
+```
+

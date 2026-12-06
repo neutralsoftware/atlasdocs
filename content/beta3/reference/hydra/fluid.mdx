@@ -1,0 +1,140 @@
+---
+title: "Fluid"
+description: "Renderable water surface with configurable extent, color, wave motion, and textures."
+---
+**Module:** `hydra`
+
+Renderable water surface with configurable extent, color, wave motion, and textures.
+
+## Declaration
+
+```ts
+export class Fluid extends GameObject { ... }
+```
+
+**Extends:** `GameObject`
+
+## Constructors
+
+Creates a new fluid.
+
+```ts
+constructor();
+```
+
+## Properties
+
+### `waveVelocity`
+
+The wave velocity.
+
+```ts
+waveVelocity: number;
+```
+
+### `normalTexture`
+
+The normal texture.
+
+```ts
+normalTexture: Texture;
+```
+
+### `movementTexture`
+
+The movement texture.
+
+```ts
+movementTexture: Texture;
+```
+
+## Methods
+
+### `create`
+
+Create.
+
+```ts
+create(extent: Size2d, color: Color): void;
+```
+
+### `move`
+
+Translates by the supplied offset.
+
+```ts
+override move(position: Position3d): void;
+```
+
+### `setPosition`
+
+Sets the position to an absolute value.
+
+```ts
+override setPosition(position: Position3d): void;
+```
+
+### `setRotation`
+
+Replaces the rotation.
+
+```ts
+override setRotation(rotation: Rotation3d): void;
+```
+
+### `rotate`
+
+Applies an incremental rotation.
+
+```ts
+override rotate(rotation: Rotation3d): void;
+```
+
+### `setScale`
+
+Replaces the scale factors.
+
+```ts
+override setScale(scale: Scale3d): void;
+```
+
+### `setExtent`
+
+Sets extent.
+
+```ts
+setExtent(extent: Size2d): void;
+```
+
+### `setWaveVelocity`
+
+Sets wave velocity.
+
+```ts
+setWaveVelocity(velocity: number): void;
+```
+
+### `setWaterColor`
+
+Sets water color.
+
+```ts
+setWaterColor(color: Color): void;
+```
+
+### `getPosition`
+
+Returns the current position.
+
+```ts
+getPosition(): Position3d;
+```
+
+### `getScale`
+
+Returns scale.
+
+```ts
+getScale(): Scale3d;
+```
+

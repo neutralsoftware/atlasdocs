@@ -1,0 +1,80 @@
+---
+title: "Quaternion"
+description: "Four-component orientation with conversion to and from Euler rotations."
+---
+**Module:** `atlas/units`
+
+Four-component orientation with conversion to and from Euler rotations.
+
+## Declaration
+
+```ts
+export class Quaternion { ... }
+```
+
+## Constructors
+
+Creates a new quaternion.
+
+```ts
+constructor(x: number, y: number, z: number, w: number);
+```
+
+Creates a new quaternion.
+
+```ts
+constructor(rotation: Rotation3d);
+```
+
+## Properties
+
+### `x`
+
+The X.
+
+```ts
+x: number;
+```
+
+### `y`
+
+The Y.
+
+```ts
+y: number;
+```
+
+### `z`
+
+The Z.
+
+```ts
+z: number;
+```
+
+### `w`
+
+The quaternion scalar component.
+
+```ts
+w: number;
+```
+
+## Methods
+
+### `toEuler`
+
+To euler.
+
+```ts
+toEuler(): Rotation3d;
+```
+
+### `fromEuler`
+
+Creates a value from euler.
+
+```ts
+static fromEuler(rotation: Rotation3d): Quaternion;
+```
+

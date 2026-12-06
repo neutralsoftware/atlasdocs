@@ -1,0 +1,132 @@
+---
+title: "AxisTrigger"
+description: "Axis binding built from mouse motion, four directional keys, or one or two controller axes."
+---
+**Module:** `atlas/input`
+
+Axis binding built from mouse motion, four directional keys, or one or two controller axes.
+
+## Declaration
+
+```ts
+export class AxisTrigger { ... }
+```
+
+## Properties
+
+### `type`
+
+The category or discriminator for this value.
+
+```ts
+type: AxisTriggerType;
+```
+
+### `positiveX`
+
+The positive X.
+
+```ts
+positiveX: Trigger;
+```
+
+### `negativeX`
+
+The negative X.
+
+```ts
+negativeX: Trigger;
+```
+
+### `positiveY`
+
+The positive Y.
+
+```ts
+positiveY: Trigger;
+```
+
+### `negativeY`
+
+The negative Y.
+
+```ts
+negativeY: Trigger;
+```
+
+### `controllerId`
+
+The runtime controller identifier.
+
+```ts
+controllerId?: number;
+```
+
+### `controllerAxisSingle`
+
+Whether this binding reads one controller axis.
+
+```ts
+controllerAxisSingle: boolean;
+```
+
+### `axisIndex`
+
+The optional axis index.
+
+```ts
+axisIndex?: number;
+```
+
+### `axisIndexY`
+
+The axis index Y.
+
+```ts
+axisIndexY: number;
+```
+
+### `isJoystick`
+
+Whether the device exposes raw joystick axes and buttons.
+
+```ts
+isJoystick: boolean;
+```
+
+## Methods
+
+### `fromMouse`
+
+Creates an axis binding driven by mouse motion.
+
+```ts
+static fromMouse(): AxisTrigger;
+```
+
+### `fromKeys`
+
+Creates a two-axis binding; arguments are positive X, negative X, positive Y, then negative Y.
+
+```ts
+static fromKeys(
+            positiveX: Key,
+            negativeX: Key,
+            positiveY: Key,
+            negativeY: Key,
+        ): AxisTrigger;
+```
+
+### `fromControllerAxis`
+
+Binds a controller axis or pair; single selects one axis, otherwise axisIndexY supplies the second axis.
+
+```ts
+static fromControllerAxis(
+            controllerId: number,
+            axisIndex: number,
+            single: boolean,
+            axisIndexY?: number,
+        ): AxisTrigger;
+```
+

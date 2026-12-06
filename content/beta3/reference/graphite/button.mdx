@@ -1,0 +1,250 @@
+---
+title: "Button"
+description: "Clickable text button with hover, enabled state, and click callback support."
+---
+**Module:** `graphite`
+
+Clickable text button with hover, enabled state, and click callback support.
+
+## Declaration
+
+```ts
+export class Button extends UIObject { ... }
+```
+
+**Extends:** `UIObject`
+
+## Constructors
+
+Creates a new button.
+
+```ts
+constructor();
+```
+
+Creates a new button.
+
+```ts
+constructor(font: Font, label: string, position: Position2d);
+```
+
+## Properties
+
+### `label`
+
+The label.
+
+```ts
+label: string;
+```
+
+### `font`
+
+The font.
+
+```ts
+font: Font;
+```
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `fontSize`
+
+The font size.
+
+```ts
+fontSize: number;
+```
+
+### `padding`
+
+The padding.
+
+```ts
+padding: Size2d;
+```
+
+### `minimumSize`
+
+The minimum size.
+
+```ts
+minimumSize: Size2d;
+```
+
+### `textColor`
+
+The text color.
+
+```ts
+textColor: Color;
+```
+
+### `backgroundColor`
+
+The background color.
+
+```ts
+backgroundColor: Color;
+```
+
+### `hoverBackgroundColor`
+
+The hover background color.
+
+```ts
+hoverBackgroundColor: Color;
+```
+
+### `pressedBackgroundColor`
+
+The pressed background color.
+
+```ts
+pressedBackgroundColor: Color;
+```
+
+### `borderColor`
+
+The border color.
+
+```ts
+borderColor: Color;
+```
+
+### `hoverBorderColor`
+
+The hover border color.
+
+```ts
+hoverBorderColor: Color;
+```
+
+### `enabled`
+
+Whether this feature is enabled.
+
+```ts
+enabled: boolean;
+```
+
+## Methods
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+override getSize(): Size2d;
+```
+
+### `getScreenPosition`
+
+Returns the UI element's screen-space position.
+
+```ts
+override getScreenPosition(): Position2d;
+```
+
+### `setScreenPosition`
+
+Sets the UI element's screen-space position.
+
+```ts
+override setScreenPosition(position: Position2d): void;
+```
+
+### `getLabel`
+
+Returns label.
+
+```ts
+getLabel(): string;
+```
+
+### `isHovered`
+
+Reports whether hovered.
+
+```ts
+isHovered(): boolean;
+```
+
+### `isEnabled`
+
+Reports whether enabled.
+
+```ts
+isEnabled(): boolean;
+```
+
+### `style`
+
+Returns the element's style.
+
+```ts
+style(): UIStyle;
+```
+
+### `setLabel`
+
+Sets label.
+
+```ts
+setLabel(label: string): Button;
+```
+
+### `setPadding`
+
+Sets padding.
+
+```ts
+setPadding(padding: Size2d): Button;
+```
+
+### `setMinimumSize`
+
+Sets minimum size.
+
+```ts
+setMinimumSize(size: Size2d): Button;
+```
+
+### `setFontSize`
+
+Sets font size.
+
+```ts
+setFontSize(size: number): Button;
+```
+
+### `setStyle`
+
+Applies a style to the element.
+
+```ts
+setStyle(style: UIStyle): Button;
+```
+
+### `setOnClick`
+
+Registers the click callback and returns this button for chaining.
+
+```ts
+setOnClick(callback: Button.ClickCallback): Button;
+```
+
+### `setEnabled`
+
+Sets enabled.
+
+```ts
+setEnabled(enabled: boolean): void;
+```
+

@@ -1,0 +1,53 @@
+---
+title: "Motor"
+description: "Optional joint motor with force and torque limits."
+---
+**Module:** `bezel`
+
+Optional joint motor with force and torque limits.
+
+## Declaration
+
+```ts
+export type Motor = {
+        /**
+         * Whether this feature is enabled.
+         */
+        enabled: boolean;
+        /**
+         * The maximum force.
+         */
+        maxForce: number;
+        /**
+         * The maximum torque.
+         */
+        maxTorque: number;
+    };
+```
+
+## Properties
+
+### `enabled`
+
+Whether this feature is enabled.
+
+```ts
+enabled: boolean;
+```
+
+### `maxForce`
+
+The maximum force.
+
+```ts
+maxForce: number;
+```
+
+### `maxTorque`
+
+The maximum torque.
+
+```ts
+maxTorque: number;
+```
+

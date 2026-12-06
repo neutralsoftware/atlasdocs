@@ -1,0 +1,65 @@
+---
+title: "VehicleControllerSettings"
+description: "Engine, transmission, and differential configuration for a vehicle."
+---
+**Module:** `bezel`
+
+Engine, transmission, and differential configuration for a vehicle.
+
+## Declaration
+
+```ts
+export type VehicleControllerSettings = {
+        /**
+         * The engine.
+         */
+        engine: VehicleEngine;
+        /**
+         * The transmission.
+         */
+        transmission: VehicleTransmission;
+        /**
+         * The collection of differentials.
+         */
+        differentials: VehicleDifferential[];
+        /**
+         * The differential limited slip ratio.
+         */
+        differentialLimitedSlipRatio: number;
+    };
+```
+
+## Properties
+
+### `engine`
+
+The engine.
+
+```ts
+engine: VehicleEngine;
+```
+
+### `transmission`
+
+The transmission.
+
+```ts
+transmission: VehicleTransmission;
+```
+
+### `differentials`
+
+The collection of differentials.
+
+```ts
+differentials: VehicleDifferential[];
+```
+
+### `differentialLimitedSlipRatio`
+
+The differential limited slip ratio.
+
+```ts
+differentialLimitedSlipRatio: number;
+```
+

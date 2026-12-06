@@ -1,0 +1,33 @@
+---
+title: "atlas/input"
+description: "Input devices, bindings, action polling, and interaction callbacks."
+---
+`declare module "atlas/input"`
+
+Input devices, bindings, action polling, and interaction callbacks.
+
+## Enums
+
+- [`Key`](/beta3/reference/atlas/input/key) — Keyboard identifiers used by input polling and trigger bindings.
+- [`MouseButton`](/beta3/reference/atlas/input/mouse-button) — Mouse button identifiers used by input polling and trigger bindings.
+- [`TriggerType`](/beta3/reference/atlas/input/trigger-type) — Discriminator selecting the active field of a button trigger.
+- [`AxisTriggerType`](/beta3/reference/atlas/input/axis-trigger-type) — Source of axis input: mouse motion, directional keys, or controller axes.
+
+## Types
+
+- [`ControllerButtonTrigger`](/beta3/reference/atlas/input/controller-button-trigger) — Controller identifier and device button index for a button binding.
+- [`AxisPacket`](/beta3/reference/atlas/input/axis-packet) — Axis action sample containing value-based input and motion deltas with flags identifying the available sources.
+- [`MousePacket`](/beta3/reference/atlas/input/mouse-packet) — Mouse position and motion offsets passed to interactive callbacks.
+- [`MouseScrollPacket`](/beta3/reference/atlas/input/mouse-scroll-packet) — Horizontal and vertical scroll offsets.
+
+## Classes
+
+- [`Trigger`](/beta3/reference/atlas/input/trigger) — Digital input binding. Use a factory to populate the fields corresponding to its type.
+- [`AxisTrigger`](/beta3/reference/atlas/input/axis-trigger) — Axis binding built from mouse motion, four directional keys, or one or two controller axes.
+- [`InputAction`](/beta3/reference/atlas/input/input-action) — Named button or axis mapping. Register it before querying it.
+- [`Interactive`](/beta3/reference/atlas/input/interactive) — Callback interface for keyboard, mouse, scroll, and per-frame interaction.
+
+## Values
+
+- [`Input`](/beta3/reference/atlas/input/input) — Global input polling, text input, mouse capture, and named action registration.
+

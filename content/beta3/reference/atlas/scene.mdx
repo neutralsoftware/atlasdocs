@@ -1,0 +1,134 @@
+---
+title: "Scene"
+description: "Access to the active scene, its lighting, atmosphere, camera, and window."
+---
+**Module:** `atlas`
+
+Access to the active scene, its lighting, atmosphere, camera, and window.
+
+## Declaration
+
+```ts
+export class Scene { ... }
+```
+
+## Properties
+
+### `name`
+
+The human-readable name.
+
+```ts
+name: string;
+```
+
+### `atmosphere`
+
+The scene atmosphere controller.
+
+```ts
+atmosphere: Atmosphere;
+```
+
+## Methods
+
+### `setAmbientIntensity`
+
+Sets ambient intensity.
+
+```ts
+setAmbientIntensity(intensity: number): void;
+```
+
+```ts
+setAmbientIntensity(intensity: number): void;
+```
+
+### `setAutomaticAmbient`
+
+Sets automatic ambient.
+
+```ts
+setAutomaticAmbient(enabled: boolean): void;
+```
+
+### `setSkybox`
+
+Sets skybox.
+
+```ts
+setSkybox(skybox: Skybox): void;
+```
+
+### `useAtmosphereSkybox`
+
+Configures the use of atmosphere skybox.
+
+```ts
+useAtmosphereSkybox(enabled: boolean): void;
+```
+
+### `setEnvironment`
+
+Sets environment.
+
+```ts
+setEnvironment(environment: Environment): void;
+```
+
+### `setAmbientColor`
+
+Sets ambient color.
+
+```ts
+setAmbientColor(color: Color): void;
+```
+
+### `addDirectionalLight`
+
+Adds directional light.
+
+```ts
+addDirectionalLight(light: DirectionalLight): void;
+```
+
+### `addLight`
+
+Adds light.
+
+```ts
+addLight(light: Light): void;
+```
+
+### `addSpotLight`
+
+Adds spot light.
+
+```ts
+addSpotLight(light: SpotLight): void;
+```
+
+### `addAreaLight`
+
+Adds area light.
+
+```ts
+addAreaLight(light: AreaLight): void;
+```
+
+### `getCamera`
+
+Returns the active camera.
+
+```ts
+getCamera(): Camera;
+```
+
+### `getWindow`
+
+Returns the active runtime window.
+
+```ts
+getWindow(): Window;
+```
+

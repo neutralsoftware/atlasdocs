@@ -1,0 +1,50 @@
+---
+title: "Echo"
+description: "Delay effect with decay and wet/dry controls."
+---
+**Module:** `finewave`
+
+Delay effect with decay and wet/dry controls.
+
+## Declaration
+
+```ts
+export class Echo extends AudioEffect { ... }
+```
+
+**Extends:** `AudioEffect`
+
+## Methods
+
+### `setDelay`
+
+Sets the echo delay in seconds.
+
+```ts
+setDelay(delay: number): void;
+```
+
+### `setDecay`
+
+Sets decay.
+
+```ts
+setDecay(decay: number): void;
+```
+
+### `setWetLevel`
+
+Sets wet level.
+
+```ts
+setWetLevel(level: number): void;
+```
+
+### `setDryLevel`
+
+Sets dry level.
+
+```ts
+setDryLevel(level: number): void;
+```
+

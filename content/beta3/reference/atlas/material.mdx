@@ -1,0 +1,214 @@
+---
+title: "Material"
+description: "Physically based surface properties. Defaults include white albedo, metallic 0, roughness 0.5, and AO 1."
+---
+**Module:** `atlas`
+
+Physically based surface properties. Defaults include white albedo, metallic 0, roughness 0.5, and AO 1.
+
+## Declaration
+
+```ts
+export class Material { ... }
+```
+
+## Constructors
+
+Creates a new material.
+
+```ts
+constructor();
+```
+
+## Properties
+
+### `albedo`
+
+The albedo.
+
+```ts
+albedo: Color;
+```
+
+### `metallic`
+
+The metallic.
+
+```ts
+metallic: number;
+```
+
+### `roughness`
+
+The roughness.
+
+```ts
+roughness: number;
+```
+
+### `ao`
+
+Ambient occlusion factor; defaults to 1.
+
+```ts
+ao: number;
+```
+
+### `reflectivity`
+
+The reflectivity.
+
+```ts
+reflectivity: number;
+```
+
+### `emissiveColor`
+
+The emissive color.
+
+```ts
+emissiveColor: Color;
+```
+
+### `emissiveIntensity`
+
+The emissive intensity.
+
+```ts
+emissiveIntensity: number;
+```
+
+### `normalMapStrength`
+
+The normal map strength.
+
+```ts
+normalMapStrength: number;
+```
+
+### `useNormalMap`
+
+Whether normal-map shading is enabled.
+
+```ts
+useNormalMap: boolean;
+```
+
+### `transmittance`
+
+The transmittance.
+
+```ts
+transmittance: number;
+```
+
+### `ior`
+
+Index of refraction; defaults to 1.
+
+```ts
+ior: number;
+```
+
+### `abbeNumber`
+
+```ts
+abbeNumber: number;
+```
+
+### `attenuationColor`
+
+```ts
+attenuationColor: Color;
+```
+
+### `attenuationDistance`
+
+```ts
+attenuationDistance: number;
+```
+
+### `isVolume`
+
+```ts
+isVolume: boolean;
+```
+
+### `volumeDensity`
+
+```ts
+volumeDensity: number;
+```
+
+### `volumeAbsorptionColor`
+
+```ts
+volumeAbsorptionColor: Color;
+```
+
+### `volumeAbsorptionStrength`
+
+```ts
+volumeAbsorptionStrength: number;
+```
+
+### `volumeScatteringColor`
+
+```ts
+volumeScatteringColor: Color;
+```
+
+### `volumeScatteringStrength`
+
+```ts
+volumeScatteringStrength: number;
+```
+
+### `volumeAnisotropy`
+
+```ts
+volumeAnisotropy: number;
+```
+
+### `volumeEmissionColor`
+
+```ts
+volumeEmissionColor: Color;
+```
+
+### `volumeEmissionStrength`
+
+```ts
+volumeEmissionStrength: number;
+```
+
+### `subsurfaceWeight`
+
+```ts
+subsurfaceWeight: number;
+```
+
+### `subsurfaceScale`
+
+```ts
+subsurfaceScale: number;
+```
+
+### `subsurfaceAnisotropy`
+
+```ts
+subsurfaceAnisotropy: number;
+```
+
+### `subsurfaceColor`
+
+```ts
+subsurfaceColor: Color;
+```
+
+### `subsurfaceRadius`
+
+```ts
+subsurfaceRadius: Color;
+```
+

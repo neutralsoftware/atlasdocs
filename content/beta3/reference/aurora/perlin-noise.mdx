@@ -1,0 +1,32 @@
+---
+title: "PerlinNoise"
+description: "Two-dimensional Perlin noise generator with optional seed."
+---
+**Module:** `aurora`
+
+Two-dimensional Perlin noise generator with optional seed.
+
+## Declaration
+
+```ts
+export class PerlinNoise { ... }
+```
+
+## Constructors
+
+Creates a new perlin noise.
+
+```ts
+constructor(seed?: number);
+```
+
+## Methods
+
+### `noise`
+
+Samples the noise function at the supplied coordinates.
+
+```ts
+noise(x: number, y: number): number;
+```
+

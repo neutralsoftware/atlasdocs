@@ -1,0 +1,32 @@
+---
+title: "WorleyNoise"
+description: "Cellular noise generator configured by point count and optional seed."
+---
+**Module:** `aurora`
+
+Cellular noise generator configured by point count and optional seed.
+
+## Declaration
+
+```ts
+export class WorleyNoise { ... }
+```
+
+## Constructors
+
+Creates a new worley noise.
+
+```ts
+constructor(numPoints: number, seed?: number);
+```
+
+## Methods
+
+### `noise`
+
+Samples the noise function at the supplied coordinates.
+
+```ts
+noise(x: number, y: number): number;
+```
+

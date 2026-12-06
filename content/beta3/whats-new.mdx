@@ -1,0 +1,23 @@
+---
+title: What's new in Atlas Beta 3 Pictor
+description: Skeletal animation, model import, and lighting changes for scene authors moving from Lyra.
+---
+
+**Bringing a world to life** starts with a model that can move. Pictor imports skeletal bindings and named animation clips, skins animated meshes on the GPU in raster passes, and lets you author transitions in the editor.
+
+## Animation
+
+Use a state for each action, choose its clip, and set its playback speed and loop behavior. A transition can wait for a clip to finish or crossfade when a parameter condition becomes true. Follow [Animate a model with a state machine](/beta3/animation) to test a two-clip graph.
+
+## Imported scenes and rendering
+
+The glTF importer now honors texture transforms across material maps and preserves tangent handedness. When reopening a textured model, look at asymmetric details such as lettering and seams to check orientation. Inspect normal maps under a side light to check how the surface responds.
+
+Large static scenes can load model geometry in parallel. Deferred rendering culls off-camera meshes, and mesh decals render in raster and Photon paths. Photon also traces animated mesh poses. See [Photon](/beta3/photon) for renderer selection and device requirements.
+
+## Open a Lyra project
+
+1. Make a copy of the complete project, including its source models, textures and scenes.
+2. Install the Pictor editor and matching runtime. Check the registered version identifier before updating `atlas_version` in the copy's `project.atlas`.
+3. Refresh the project's scripting declarations with `atlas script init` and compile scripts with `atlas script compile`. Consult the [Pictor scripting reference](/beta3/reference) for signatures.
+4. Run a familiar scene. Compare imported materials and decals, then test an animated model in the renderer you plan to ship.

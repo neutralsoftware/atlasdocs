@@ -1,0 +1,32 @@
+---
+title: "FractalNoise"
+description: "Layered noise generator configured by octave count and persistence."
+---
+**Module:** `aurora`
+
+Layered noise generator configured by octave count and persistence.
+
+## Declaration
+
+```ts
+export class FractalNoise { ... }
+```
+
+## Constructors
+
+Creates a new fractal noise.
+
+```ts
+constructor(o: number, p: number);
+```
+
+## Methods
+
+### `noise`
+
+Samples the noise function at the supplied coordinates.
+
+```ts
+noise(x: number, y: number): number;
+```
+

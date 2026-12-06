@@ -1,0 +1,266 @@
+---
+title: "Color"
+description: "RGBA color, conventionally using 0–1 channels. Arithmetic returns new colors and includes alpha without clamping."
+---
+**Module:** `atlas/units`
+
+RGBA color, conventionally using 0–1 channels. Arithmetic returns new colors and includes alpha without clamping.
+
+## Declaration
+
+```ts
+export class Color { ... }
+```
+
+## Constructors
+
+Creates a new color.
+
+```ts
+constructor(r: number, g: number, b: number, a?: number);
+```
+
+## Properties
+
+### `r`
+
+The red channel.
+
+```ts
+r: number;
+```
+
+### `g`
+
+The green channel.
+
+```ts
+g: number;
+```
+
+### `b`
+
+The blue channel.
+
+```ts
+b: number;
+```
+
+### `a`
+
+Alpha channel; the constructor defaults to 1 (opaque).
+
+```ts
+a: number;
+```
+
+## Methods
+
+### `add`
+
+Returns a new value by adding the operand component-wise; a numeric operand applies to every component.
+
+```ts
+add(other: Color | number): Color;
+```
+
+### `subtract`
+
+Returns a new value by subtracting the operand component-wise; a numeric operand applies to every component.
+
+```ts
+subtract(other: Color | number): Color;
+```
+
+### `multiply`
+
+Returns a new value by multiplying by the operand component-wise; a numeric operand applies to every component.
+
+```ts
+multiply(other: Color | number): Color;
+```
+
+### `divide`
+
+Returns a new value by dividing by the operand component-wise; a numeric operand applies to every component.
+
+```ts
+divide(other: Color | number): Color;
+```
+
+### `is`
+
+Tests exact equality of all components.
+
+```ts
+is(other: Color): boolean;
+```
+
+### `white`
+
+White.
+
+```ts
+static white(): Color;
+```
+
+### `black`
+
+Black.
+
+```ts
+static black(): Color;
+```
+
+### `red`
+
+Red.
+
+```ts
+static red(): Color;
+```
+
+### `green`
+
+Green.
+
+```ts
+static green(): Color;
+```
+
+### `blue`
+
+Blue.
+
+```ts
+static blue(): Color;
+```
+
+### `transparent`
+
+Transparent.
+
+```ts
+static transparent(): Color;
+```
+
+### `yellow`
+
+Yellow.
+
+```ts
+static yellow(): Color;
+```
+
+### `cyan`
+
+Cyan.
+
+```ts
+static cyan(): Color;
+```
+
+### `magenta`
+
+Magenta.
+
+```ts
+static magenta(): Color;
+```
+
+### `gray`
+
+Gray.
+
+```ts
+static gray(): Color;
+```
+
+### `orange`
+
+Orange.
+
+```ts
+static orange(): Color;
+```
+
+### `purple`
+
+Purple.
+
+```ts
+static purple(): Color;
+```
+
+### `brown`
+
+Brown.
+
+```ts
+static brown(): Color;
+```
+
+### `pink`
+
+Pink.
+
+```ts
+static pink(): Color;
+```
+
+### `lime`
+
+Lime.
+
+```ts
+static lime(): Color;
+```
+
+### `navy`
+
+Navy.
+
+```ts
+static navy(): Color;
+```
+
+### `teal`
+
+Teal.
+
+```ts
+static teal(): Color;
+```
+
+### `olive`
+
+Olive.
+
+```ts
+static olive(): Color;
+```
+
+### `maroon`
+
+Maroon.
+
+```ts
+static maroon(): Color;
+```
+
+### `fromHex`
+
+Creates an opaque color from RGB or RRGGBB hexadecimal text, with an optional leading #.
+
+```ts
+static fromHex(hex: string): Color;
+```
+
+### `mix`
+
+Linearly interpolates all RGBA channels; t = 0 selects color1 and t = 1 selects color2. The factor is not clamped.
+
+```ts
+static mix(color1: Color, color2: Color, t: number): Color;
+```
+

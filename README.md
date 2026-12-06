@@ -17,13 +17,13 @@ Open http://localhost:3000 with your browser to see the result.
 
 ## Documentation versions
 
-Beta 2 Lyra lives in `content/beta2` and is the default documentation version.
+Beta 3 Pictor is the default in `content/beta3`. Beta 2 Lyra remains available in `content/beta2`.
 Beta 1 Vela remains available in `content/beta1`.
 
-Regenerate the Beta 2 scripting reference from its saved declaration snapshot:
+Regenerate the Beta 3 scripting reference from its saved declaration snapshot:
 
 ```bash
-bun docs:generate beta2
+bun docs:generate beta3
 ```
 
 The generator uses `reference/<version>/atlas.d.ts` when present and otherwise

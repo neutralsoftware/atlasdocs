@@ -1,0 +1,84 @@
+---
+title: "SpringJoint"
+description: "Distance constraint with spring behavior and optional length limits."
+---
+**Module:** `bezel`
+
+Distance constraint with spring behavior and optional length limits.
+
+## Declaration
+
+```ts
+export class SpringJoint extends Joint { ... }
+```
+
+**Extends:** `Joint`
+
+## Properties
+
+### `anchorB`
+
+The anchor b.
+
+```ts
+anchorB: Position3d;
+```
+
+### `restLength`
+
+The rest length.
+
+```ts
+restLength: number;
+```
+
+### `useLimits`
+
+Whether minimum and maximum length limits are enforced.
+
+```ts
+useLimits: boolean;
+```
+
+### `minLength`
+
+The minimum length.
+
+```ts
+minLength: number;
+```
+
+### `maxLength`
+
+The maximum length.
+
+```ts
+maxLength: number;
+```
+
+### `spring`
+
+The spring.
+
+```ts
+spring: Spring;
+```
+
+## Methods
+
+### `beforePhysics`
+
+Runs immediately before the physics simulation step.
+
+```ts
+override beforePhysics(): void;
+```
+
+### `breakJoint`
+
+Breaks the physical constraint between the joint members.
+
+```ts
+override breakJoint(): void;
+```
+

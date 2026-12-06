@@ -1,0 +1,131 @@
+---
+title: "SpotLight"
+description: "Positioned cone light with inner and outer cutoffs, direction, and range."
+---
+**Module:** `atlas/graphics`
+
+Positioned cone light with inner and outer cutoffs, direction, and range.
+
+## Declaration
+
+```ts
+export class SpotLight { ... }
+```
+
+## Constructors
+
+Creates a new spot light.
+
+```ts
+constructor(
+            position?: Position3d,
+            direction?: Magnitude3d,
+            color?: Color,
+            cutOff?: number,
+            outerCutOff?: number,
+            shineColor?: Color,
+            intensity?: number,
+            range?: number,
+        );
+```
+
+## Properties
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `direction`
+
+The normalized direction vector.
+
+```ts
+direction: Magnitude3d;
+```
+
+### `color`
+
+The RGBA color.
+
+```ts
+color: Color;
+```
+
+### `shineColor`
+
+The shine color.
+
+```ts
+shineColor: Color;
+```
+
+### `range`
+
+The range.
+
+```ts
+range: number;
+```
+
+### `cutOff`
+
+The cut off.
+
+```ts
+cutOff: number;
+```
+
+### `outerCutOff`
+
+The outer cut off.
+
+```ts
+outerCutOff: number;
+```
+
+### `intensity`
+
+The effect intensity.
+
+```ts
+intensity: number;
+```
+
+## Methods
+
+### `setColor`
+
+Updates the color used by this object.
+
+```ts
+setColor(color: Color): void;
+```
+
+### `createDebugObject`
+
+Creates a visual representation of the light for debugging.
+
+```ts
+createDebugObject(): void;
+```
+
+### `lookAt`
+
+Orients toward the target position.
+
+```ts
+lookAt(target: Position3d): void;
+```
+
+### `castShadows`
+
+Enables shadow casting with the requested shadow-map resolution.
+
+```ts
+castShadows(resolution: number): void;
+```
+

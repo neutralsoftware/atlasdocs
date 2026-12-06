@@ -1,0 +1,481 @@
+---
+title: "Window"
+description: "Active runtime window: scene objects, input, audio, display configuration, and frame timing."
+---
+**Module:** `atlas`
+
+Active runtime window: scene objects, input, audio, display configuration, and frame timing.
+
+## Declaration
+
+```ts
+export class Window { ... }
+```
+
+## Properties
+
+### `title`
+
+The title.
+
+```ts
+title: string;
+```
+
+### `width`
+
+The width.
+
+```ts
+width: number;
+```
+
+### `height`
+
+The height.
+
+```ts
+height: number;
+```
+
+### `currentFrame`
+
+The zero-based frame counter.
+
+```ts
+currentFrame: number;
+```
+
+### `audioEngine`
+
+The audio engine.
+
+```ts
+audioEngine: AudioEngine;
+```
+
+### `main`
+
+The main.
+
+```ts
+main: Window;
+```
+
+### `gravity`
+
+The gravitational acceleration applied by the simulation.
+
+```ts
+gravity: number;
+```
+
+### `usesDeferred`
+
+Whether the window uses deferred rendering.
+
+```ts
+usesDeferred: boolean;
+```
+
+## Methods
+
+### `setClearColor`
+
+Sets clear color.
+
+```ts
+setClearColor(color: Color): void;
+```
+
+### `close`
+
+Close.
+
+```ts
+close(): void;
+```
+
+### `setFullscreen`
+
+Sets fullscreen.
+
+```ts
+setFullscreen(enabled: boolean): void;
+```
+
+```ts
+setFullscreen(monitor: Monitor): void;
+```
+
+### `setWindowed`
+
+Sets windowed.
+
+```ts
+setWindowed(config: WindowConfiguration): void;
+```
+
+### `enumerateMonitors`
+
+Enumerate monitors.
+
+```ts
+enumerateMonitors(): Monitor[];
+```
+
+### `getControllers`
+
+Returns controllers.
+
+```ts
+getControllers(): ControllerID[];
+```
+
+### `getController`
+
+Returns controller.
+
+```ts
+getController(id: ControllerID): Controller | null;
+```
+
+### `getJoystick`
+
+Returns joystick.
+
+```ts
+getJoystick(id: ControllerID): Joystick | null;
+```
+
+### `instantiate`
+
+Adds an object to the runtime window.
+
+```ts
+instantiate(object: GameObject): void;
+```
+
+### `destroy`
+
+Removes an object from the runtime window.
+
+```ts
+destroy(object: GameObject): void;
+```
+
+### `addUIObject`
+
+Adds a UI element to the window.
+
+```ts
+addUIObject(object: UIObject): void;
+```
+
+### `setCamera`
+
+Sets camera.
+
+```ts
+setCamera(camera: Camera): void;
+```
+
+### `setScene`
+
+Sets scene.
+
+```ts
+setScene(scene: Scene): void;
+```
+
+### `getTime`
+
+Returns time.
+
+```ts
+getTime(): number;
+```
+
+### `isKeyActive`
+
+Reports whether key active.
+
+```ts
+isKeyActive(key: Key): boolean;
+```
+
+### `isMouseButtonActive`
+
+Reports whether mouse button active.
+
+```ts
+isMouseButtonActive(button: MouseButton): boolean;
+```
+
+### `isMouseButtonPressed`
+
+Reports whether mouse button pressed.
+
+```ts
+isMouseButtonPressed(button: MouseButton): boolean;
+```
+
+### `getTextInput`
+
+Returns text collected by the runtime's text input system.
+
+```ts
+getTextInput(): string;
+```
+
+### `startTextInput`
+
+Enables text input collection.
+
+```ts
+startTextInput(): void;
+```
+
+### `stopTextInput`
+
+Disables text input collection.
+
+```ts
+stopTextInput(): void;
+```
+
+### `isTextInputActive`
+
+Reports whether text input collection is enabled.
+
+```ts
+isTextInputActive(): boolean;
+```
+
+### `isControllerButtonPressed`
+
+Reports whether controller button pressed.
+
+```ts
+isControllerButtonPressed(
+            controllerID: number,
+            buttonIndex: number,
+        ): boolean;
+```
+
+### `getControllerAxisValue`
+
+Returns controller axis value.
+
+```ts
+getControllerAxisValue(controllerID: number, axisIndex: number): number;
+```
+
+### `getControllerAxisPairValue`
+
+Returns controller axis pair value.
+
+```ts
+getControllerAxisPairValue(
+            controllerID: number,
+            axisIndexX: number,
+            axisIndexY: number,
+        ): Position2d;
+```
+
+### `releaseMouse`
+
+Releases mouse capture.
+
+```ts
+releaseMouse(): void;
+```
+
+### `captureMouse`
+
+Captures the mouse for relative input.
+
+```ts
+captureMouse(): void;
+```
+
+### `getCursorPosition`
+
+Returns cursor position.
+
+```ts
+getCursorPosition(): Position2d;
+```
+
+### `getCurrentScene`
+
+Returns current scene.
+
+```ts
+getCurrentScene(): Scene;
+```
+
+### `getCamera`
+
+Returns the active camera.
+
+```ts
+getCamera(): Camera;
+```
+
+### `addRenderTarget`
+
+Adds render target.
+
+```ts
+addRenderTarget(): RenderTarget;
+```
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+getSize(): Size2d;
+```
+
+### `activateDebug`
+
+Activate debug.
+
+```ts
+activateDebug(): void;
+```
+
+### `desactivateDebug`
+
+Disables the debug display. The method name retains the spelling used by this declaration.
+
+```ts
+desactivateDebug(): void;
+```
+
+### `getDeltaTime`
+
+Returns delta time.
+
+```ts
+getDeltaTime(): number;
+```
+
+### `getFramesPerSecond`
+
+Returns frames per second.
+
+```ts
+getFramesPerSecond(): number;
+```
+
+### `useAtlasTracer`
+
+Configures the use of atlas tracer.
+
+```ts
+useAtlasTracer(enabled: boolean): void;
+```
+
+### `setLogOutput`
+
+Sets log output.
+
+```ts
+setLogOutput(
+            showLogs: boolean,
+            showWarnings: boolean,
+            showErrors: boolean,
+        ): void;
+```
+
+### `getRenderScale`
+
+Returns render scale.
+
+```ts
+getRenderScale(): number;
+```
+
+### `useMetalUpscaling`
+
+Configures the use of metal upscaling.
+
+```ts
+useMetalUpscaling(ratio: number): void;
+```
+
+### `isMetalUpscalingEnabled`
+
+Reports whether metal upscaling enabled.
+
+```ts
+isMetalUpscalingEnabled(): boolean;
+```
+
+### `getMetalUpscalingRatio`
+
+Returns metal upscaling ratio.
+
+```ts
+getMetalUpscalingRatio(): number;
+```
+
+### `getSSAORenderScale`
+
+Returns screen-space ambient occlusion render scale.
+
+```ts
+getSSAORenderScale(): number;
+```
+
+### `addInputAction`
+
+Registers a named input action for later polling.
+
+```ts
+addInputAction(action: InputAction): void;
+```
+
+### `resetInputActions`
+
+Clears the registered input actions.
+
+```ts
+resetInputActions(): void;
+```
+
+### `getInputAction`
+
+Returns the registered action with this name, or null if it is missing.
+
+```ts
+getInputAction(name: string): InputAction | null;
+```
+
+### `isActionTriggered`
+
+Reports whether action triggered.
+
+```ts
+isActionTriggered(name: string): boolean;
+```
+
+### `isActionCurrentlyActive`
+
+Reports whether action currently active.
+
+```ts
+isActionCurrentlyActive(name: string): boolean;
+```
+
+### `getActionAxisValue`
+
+Returns action axis value.
+
+```ts
+getActionAxisValue(name: string): AxisPacket;
+```
+

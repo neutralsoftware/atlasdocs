@@ -1,0 +1,53 @@
+---
+title: "RaycastResult"
+description: "Ray query hits and nearest-hit information; hit is null when no closest hit exists."
+---
+**Module:** `bezel`
+
+Ray query hits and nearest-hit information; hit is null when no closest hit exists.
+
+## Declaration
+
+```ts
+export type RaycastResult = {
+        /**
+         * The collection of hits.
+         */
+        hits: RaycastHit[];
+        /**
+         * The hit, or `null` when unavailable.
+         */
+        hit: RaycastHit | null;
+        /**
+         * The closest distance.
+         */
+        closestDistance: number;
+    };
+```
+
+## Properties
+
+### `hits`
+
+The collection of hits.
+
+```ts
+hits: RaycastHit[];
+```
+
+### `hit`
+
+The hit, or `null` when unavailable.
+
+```ts
+hit: RaycastHit | null;
+```
+
+### `closestDistance`
+
+The closest distance.
+
+```ts
+closestDistance: number;
+```
+

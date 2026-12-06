@@ -1,0 +1,24 @@
+---
+title: "hydra"
+description: "Atmosphere, weather, clouds, and water rendering."
+---
+`declare module "hydra"`
+
+Atmosphere, weather, clouds, and water rendering.
+
+## Classes
+
+- [`WorleyNoise3D`](/beta3/reference/hydra/worley-noise3-d) — Three-dimensional cellular noise with helpers producing texture handles.
+- [`Clouds`](/beta3/reference/hydra/clouds) — Volumetric cloud noise and rendering controls, including density, lighting steps, and wind.
+- [`Atmosphere`](/beta3/reference/hydra/atmosphere) — Day/night cycle, sky colors, celestial lighting, weather, and clouds.
+- [`Fluid`](/beta3/reference/hydra/fluid) — Renderable water surface with configurable extent, color, wave motion, and textures.
+
+## Enums
+
+- [`WeatherCondition`](/beta3/reference/hydra/weather-condition) — Weather preset represented by a WeatherState.
+
+## Types
+
+- [`WeatherState`](/beta3/reference/hydra/weather-state) — Weather condition, intensity, and wind returned by a weather delegate.
+- [`WeatherDelegate`](/beta3/reference/hydra/weather-delegate) — Computes weather from the current view and frame information.
+

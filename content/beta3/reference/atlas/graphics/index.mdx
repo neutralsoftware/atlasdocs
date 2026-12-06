@@ -1,0 +1,34 @@
+---
+title: "atlas/graphics"
+description: "Textures, render targets, post-processing, and lighting."
+---
+`declare module "atlas/graphics"`
+
+Textures, render targets, post-processing, and lighting.
+
+## Enums
+
+- [`TextureType`](/beta3/reference/atlas/graphics/texture-type) — Texture role used by the renderer, such as albedo, normal, depth, or material data.
+- [`RenderTargetType`](/beta3/reference/atlas/graphics/render-target-type) — Framebuffer purpose and attachment configuration.
+- [`RenderPassType`](/beta3/reference/atlas/graphics/render-pass-type) — Rendering pipeline pass to enqueue for a render target.
+
+## Classes
+
+- [`Texture`](/beta3/reference/atlas/graphics/texture) — GPU texture loaded from a resource or created procedurally.
+- [`Cubemap`](/beta3/reference/atlas/graphics/cubemap) — Cube texture assembled from face resources, with helpers for updating face colors.
+- [`RenderTarget`](/beta3/reference/atlas/graphics/render-target) — Offscreen rendering destination with output textures, render passes, and post-processing effects.
+- [`Skybox`](/beta3/reference/atlas/graphics/skybox) — Scene background rendered from a cubemap.
+- [`AmbientLight`](/beta3/reference/atlas/graphics/ambient-light) — Uniform ambient illumination described by color and intensity.
+- [`Light`](/beta3/reference/atlas/graphics/light) — Point light with position, range, diffuse color, and specular shine color.
+- [`DirectionalLight`](/beta3/reference/atlas/graphics/directional-light) — Light with a direction and no positional origin, suitable for sunlight.
+- [`SpotLight`](/beta3/reference/atlas/graphics/spot-light) — Positioned cone light with inner and outer cutoffs, direction, and range.
+- [`AreaLight`](/beta3/reference/atlas/graphics/area-light) — Oriented area light with dimensions, emission range, and optional two-sided emission.
+
+## Values
+
+- [`Effects`](/beta3/reference/atlas/graphics/effects) — Built-in post-processing effect descriptors. Copy a descriptor to customize its parameters.
+
+## Types
+
+- [`Effect`](/beta3/reference/atlas/graphics/effect) — A built-in effect name or an effect descriptor containing its parameters.
+

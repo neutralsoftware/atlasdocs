@@ -1,0 +1,65 @@
+---
+title: "SweepResult"
+description: "Movement sweep contacts, nearest contact, and resulting end position."
+---
+**Module:** `bezel`
+
+Movement sweep contacts, nearest contact, and resulting end position.
+
+## Declaration
+
+```ts
+export type SweepResult = {
+        /**
+         * The collection of hits.
+         */
+        hits: SweepHit[];
+        /**
+         * The closest, or `null` when unavailable.
+         */
+        closest: SweepHit | null;
+        /**
+         * Whether the query found at least one contact.
+         */
+        hitAny: boolean;
+        /**
+         * The end position.
+         */
+        endPosition: Position3d;
+    };
+```
+
+## Properties
+
+### `hits`
+
+The collection of hits.
+
+```ts
+hits: SweepHit[];
+```
+
+### `closest`
+
+The closest, or `null` when unavailable.
+
+```ts
+closest: SweepHit | null;
+```
+
+### `hitAny`
+
+Whether the query found at least one contact.
+
+```ts
+hitAny: boolean;
+```
+
+### `endPosition`
+
+The end position.
+
+```ts
+endPosition: Position3d;
+```
+

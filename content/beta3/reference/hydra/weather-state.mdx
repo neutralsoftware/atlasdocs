@@ -1,0 +1,53 @@
+---
+title: "WeatherState"
+description: "Weather condition, intensity, and wind returned by a weather delegate."
+---
+**Module:** `hydra`
+
+Weather condition, intensity, and wind returned by a weather delegate.
+
+## Declaration
+
+```ts
+export type WeatherState = {
+        /**
+         * The current weather condition.
+         */
+        condition: WeatherCondition;
+        /**
+         * The effect intensity.
+         */
+        intensity: number;
+        /**
+         * The wind direction and strength.
+         */
+        wind: Force3d;
+    };
+```
+
+## Properties
+
+### `condition`
+
+The current weather condition.
+
+```ts
+condition: WeatherCondition;
+```
+
+### `intensity`
+
+The effect intensity.
+
+```ts
+intensity: number;
+```
+
+### `wind`
+
+The wind direction and strength.
+
+```ts
+wind: Force3d;
+```
+

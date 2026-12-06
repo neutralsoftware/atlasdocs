@@ -1,0 +1,89 @@
+---
+title: "VehicleDifferential"
+description: "Torque distribution and differential settings for a pair of wheel indices."
+---
+**Module:** `bezel`
+
+Torque distribution and differential settings for a pair of wheel indices.
+
+## Declaration
+
+```ts
+export type VehicleDifferential = {
+        /**
+         * The left wheel.
+         */
+        leftWheel: number;
+        /**
+         * The right wheel.
+         */
+        rightWheel: number;
+        /**
+         * The differential ratio.
+         */
+        differentialRatio: number;
+        /**
+         * The left right split.
+         */
+        leftRightSplit: number;
+        /**
+         * The limited slip ratio.
+         */
+        limitedSlipRatio: number;
+        /**
+         * The engine torque ratio.
+         */
+        engineTorqueRatio: number;
+    };
+```
+
+## Properties
+
+### `leftWheel`
+
+The left wheel.
+
+```ts
+leftWheel: number;
+```
+
+### `rightWheel`
+
+The right wheel.
+
+```ts
+rightWheel: number;
+```
+
+### `differentialRatio`
+
+The differential ratio.
+
+```ts
+differentialRatio: number;
+```
+
+### `leftRightSplit`
+
+The left right split.
+
+```ts
+leftRightSplit: number;
+```
+
+### `limitedSlipRatio`
+
+The limited slip ratio.
+
+```ts
+limitedSlipRatio: number;
+```
+
+### `engineTorqueRatio`
+
+The engine torque ratio.
+
+```ts
+engineTorqueRatio: number;
+```
+

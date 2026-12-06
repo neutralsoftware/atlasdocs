@@ -1,0 +1,100 @@
+---
+title: "Vehicle"
+description: "Physics vehicle component with driving inputs and configurable wheels and drivetrain."
+---
+**Module:** `bezel`
+
+Physics vehicle component with driving inputs and configurable wheels and drivetrain.
+
+## Declaration
+
+```ts
+export class Vehicle extends Component { ... }
+```
+
+**Extends:** `Component`
+
+## Properties
+
+### `settings`
+
+The settings.
+
+```ts
+settings: VehicleSettings;
+```
+
+### `forward`
+
+The forward.
+
+```ts
+forward: number;
+```
+
+### `right`
+
+The right.
+
+```ts
+right: number;
+```
+
+### `brake`
+
+The brake.
+
+```ts
+brake: number;
+```
+
+### `handBrake`
+
+The hand brake.
+
+```ts
+handBrake: number;
+```
+
+## Methods
+
+### `atAttach`
+
+Runs when the component is attached to its parent object.
+
+```ts
+override atAttach(): void;
+```
+
+### `beforePhysics`
+
+Runs immediately before the physics simulation step.
+
+```ts
+override beforePhysics(): void;
+```
+
+### `requestRecreate`
+
+Requests recreation of the vehicle physics state after configuration changes.
+
+```ts
+requestRecreate(): void;
+```
+
+### `init`
+
+Initializes the component after it is attached.
+
+```ts
+override init(): void;
+```
+
+### `update`
+
+Updates the component for the current frame.
+
+```ts
+override update(deltaTime: number): void;
+```
+

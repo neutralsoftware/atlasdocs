@@ -1,0 +1,298 @@
+---
+title: "Checkbox"
+description: "Toggleable checkbox with a label and change callback support."
+---
+**Module:** `graphite`
+
+Toggleable checkbox with a label and change callback support.
+
+## Declaration
+
+```ts
+export class Checkbox extends UIObject { ... }
+```
+
+**Extends:** `UIObject`
+
+## Constructors
+
+Creates a new checkbox.
+
+```ts
+constructor();
+```
+
+Creates a new checkbox.
+
+```ts
+constructor(font: Font, label: string, position: Position2d);
+```
+
+## Properties
+
+### `label`
+
+The label.
+
+```ts
+label: string;
+```
+
+### `font`
+
+The font.
+
+```ts
+font: Font;
+```
+
+### `position`
+
+The position in world space.
+
+```ts
+position: Position3d;
+```
+
+### `fontSize`
+
+The font size.
+
+```ts
+fontSize: number;
+```
+
+### `padding`
+
+The padding.
+
+```ts
+padding: Size2d;
+```
+
+### `boxSize`
+
+The box size.
+
+```ts
+boxSize: number;
+```
+
+### `spacing`
+
+The spacing.
+
+```ts
+spacing: number;
+```
+
+### `checked`
+
+Whether the checkbox is checked.
+
+```ts
+checked: boolean;
+```
+
+### `enabled`
+
+Whether this feature is enabled.
+
+```ts
+enabled: boolean;
+```
+
+### `textColor`
+
+The text color.
+
+```ts
+textColor: Color;
+```
+
+### `boxBackgroundColor`
+
+The box background color.
+
+```ts
+boxBackgroundColor: Color;
+```
+
+### `hoverBoxBackgroundColor`
+
+The hover box background color.
+
+```ts
+hoverBoxBackgroundColor: Color;
+```
+
+### `borderColor`
+
+The border color.
+
+```ts
+borderColor: Color;
+```
+
+### `activeBorderColor`
+
+The active border color.
+
+```ts
+activeBorderColor: Color;
+```
+
+### `checkColor`
+
+The check color.
+
+```ts
+checkColor: Color;
+```
+
+## Methods
+
+### `getSize`
+
+Returns the current dimensions.
+
+```ts
+override getSize(): Size2d;
+```
+
+### `getScreenPosition`
+
+Returns the UI element's screen-space position.
+
+```ts
+override getScreenPosition(): Position2d;
+```
+
+### `setScreenPosition`
+
+Sets the UI element's screen-space position.
+
+```ts
+override setScreenPosition(position: Position2d): void;
+```
+
+### `getLabel`
+
+Returns label.
+
+```ts
+getLabel(): string;
+```
+
+### `isChecked`
+
+Reports whether checked.
+
+```ts
+isChecked(): boolean;
+```
+
+### `isHovered`
+
+Reports whether hovered.
+
+```ts
+isHovered(): boolean;
+```
+
+### `isEnabled`
+
+Reports whether enabled.
+
+```ts
+isEnabled(): boolean;
+```
+
+### `style`
+
+Returns the element's style.
+
+```ts
+style(): UIStyle;
+```
+
+### `setLabel`
+
+Sets label.
+
+```ts
+setLabel(label: string): Checkbox;
+```
+
+### `setPadding`
+
+Sets padding.
+
+```ts
+setPadding(padding: Size2d): Checkbox;
+```
+
+### `setFontSize`
+
+Sets font size.
+
+```ts
+setFontSize(size: number): Checkbox;
+```
+
+### `setBoxSize`
+
+Sets box size.
+
+```ts
+setBoxSize(size: number): Checkbox;
+```
+
+### `setSpacing`
+
+Sets spacing.
+
+```ts
+setSpacing(spacing: number): Checkbox;
+```
+
+### `setStyle`
+
+Applies a style to the element.
+
+```ts
+setStyle(style: UIStyle): Checkbox;
+```
+
+### `setOnToggle`
+
+Registers the toggle callback and returns this checkbox for chaining.
+
+```ts
+setOnToggle(callback: Checkbox.ToggleCallback): Checkbox;
+```
+
+### `setChecked`
+
+Sets checked.
+
+```ts
+setChecked(checked: boolean): void;
+```
+
+### `setEnabled`
+
+Sets enabled.
+
+```ts
+setEnabled(enabled: boolean): void;
+```
+
+### `toggle`
+
+Toggle.
+
+```ts
+toggle(): void;
+```
+

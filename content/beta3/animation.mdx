@@ -1,0 +1,14 @@
+---
+title: Animate a model with a state machine
+description: Connect embedded glTF clips to states, conditions and crossfades in the editor.
+---
+
+Start with a rigged glTF or GLB containing two named clips, such as a character standing and walking. The names in the graph must match the imported clips.
+
+1. Add the model to the scene and select it. In the Inspector, look under **Animation → Clips**. If it says **No embedded clips**, check that the source export includes animation tracks and that you selected the model object.
+2. Open **Tools → Animation State Machine…**. In **States**, add states named `Idle` and `Walk`. Copy the corresponding clip names from the Inspector into **Clip name**. Enable **Loop** for both, set **Speed** to `1`, and choose `Idle` as the **Initial state**.
+3. In **Parameters**, create a float named `speed` with an initial value of `0`. Under **Transitions**, add a transition from `Idle` to `Walk` with the condition `speed > 0.1`. Set **Fade (seconds)** to `0.2` and leave **Wait for end** off so the change can begin during the idle loop.
+4. Save the graph as a JSON file inside your project. In the model's **Animation** card choose **Assign Graph…**, select the file, and save the scene.
+5. Run the scene to check the idle loop. To test the transition without writing gameplay code, change the parameter's initial value to `1`, save the graph and restart the scene. The model should start in Idle and blend into Walk. Restore the initial value after testing.
+
+When two outgoing transitions can both match, place the higher-priority one first. A character that stays in its first state is a good reason to check the parameter spelling, initial value, and **Wait for end** setting before changing the clips.
